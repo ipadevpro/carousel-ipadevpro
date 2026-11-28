@@ -8,7 +8,7 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-11-20 Membuat soal HOTS dari soal biasa: 3 cara mengubah pertanyaan hafalan
 - [x] 2026-11-25 Kelas ribut setelah istirahat: 3 trik menenangkan tanpa berteriak
 - [x] 2026-11-27 Kerja kelompok yang adil: cara membagi peran supaya tidak satu anak yang bekerja
-- [ ] Menyusun tujuan pembelajaran yang bisa diukur: rumus sederhana kata kerja + kondisi + kriteria
+- [x] 2026-11-29 Menyusun tujuan pembelajaran yang bisa diukur: rumus sederhana kata kerja + kondisi + kriteria
 - [ ] Umpan balik yang dibaca murid: 3 cara memberi komentar di tugas
 - [ ] Mengajak murid pendiam bicara tanpa membuatnya malu
 - [ ] Menyiapkan supervisi tanpa begadang: 3 hal yang perlu ada di modul ajar
