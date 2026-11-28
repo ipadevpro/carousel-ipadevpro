@@ -52,6 +52,17 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 28 Nov: folikel rambut (rontok/telogen), beta-karoten (karotenemia/telapak kuning), bakteri anaerob lidah (bau mulut pagi), serat otot (DOMS/pegal class meeting), otot betis (kram malam), tungau Sarcoptes (skabies/kudis santri), Malassezia (panu), adenovirus (konjungtivitis/belekan), kuku jempol kaki (cantengan/kuku tumbuh ke dalam).
 29 Nov: isoaliin (bawang putih hijau di acar), papila filiformis (lidah geografis), tungau debu rumah (rinitis alergi/bersin pagi), sel mast (biduran/urtikaria), otot sternokleidomastoideus (salah bantal/tortikolis), Trichophyton (kutu air/tinea pedis), kelenjar keringat ekrin (biang keringat/miliaria), kulit liang telinga (otitis eksterna setelah renang), kulit bibir (bibir pecah karena dijilat).
 
+## Eksperimen
+Aturan (sejak 29 Nov 2026, permintaan Devi): satu variabel per hari, sisanya pembanding; run besok mengisi hasil (menang/kalah/belum jelas). Masalah prioritas: komentar RPP mandek di 7 sejak 26 Nov (0 klik), slot 16.00 rata-rata 270–390 views.
+
+### 29 Nov 2026: baseline (bukan eksperimen)
+- Kondisi awal sebelum eksperimen dimulai. P.S. RPP versi standar ("Buat Bapak/Ibu guru yang waktunya habis di administrasi...") di 09.00 (tungau debu) dan 14.00 (telinga setelah renang). Slot 16.00 = pertanyaan guru to guru (Minggu).
+- Metrik acuan: komentar RPP total 7, klik 0; slot 16.00 rata-rata ±300 views.
+- Hasil: (diisi run 30 Nov)
+
+## Evaluasi mingguan
+(Entri pertama ditulis Minggu, 6 Des 2026.)
+
 ## Log harian
 
 ### 29 Nov 2026 (Minggu)
