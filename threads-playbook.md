@@ -40,6 +40,7 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 - **Tren 24 Nov**: format 11 bagian stabil di 1,0–2,1x tetapi hampir 0 komentar organik. Belum ada yang meledak; perlu dipantau apakah lebih pendek memengaruhi diskusi.
 - **Tren 26 Nov (update 27 Nov)**: format 11 bagian BISA meledak: Otot Masseter/gertak gigi "bukan cacingan" 130.394 views (110x, 314 share) dalam kurang dari sehari, rekor akun. Mengonfirmasi rumus tidur + mitos "cacingan" + dialog bentakan malam hari. Benjolan leher setelah pilek 5,7x (6,7 rb). Sisanya 0,9–2,1x. Hook "BAPAK, IBU GURU:" tetap lemah (0,5–1,0x).
 - **Tren 27 Nov (update 28 Nov)**: Masseter terus tumbuh ke 168 rb (221x). Hari biasa tanpa outlier naik: semua thread 1,1–3,4x, rata-rata 1.553. Hook "ANAK YANG ... BUKAN ANAK YANG JOROK. DAN ... JANGAN [cara rumahan berbahaya]" kini konsisten jadi 2 teratas harian (kutu rambut, kutil, sebelumnya ngiler, kaki bau). PENGUMUMAN tentang sensasi sesaat (brain freeze, nanas) cenderung paling bawah. Soft selling dan P.S. RPP: 0 komentar RPP baru sejak 26 Nov.
+- **Tren 28 Nov (update 29 Nov)**: outlier kedua dalam 3 hari: bau mulut pagi "bukan jorok, jangan dikerik sendok" 142.944 (106,8x) dalam kurang dari sehari. Dua outlier format 11 bagian sama-sama: tidur/bangun tidur + label "jorok/cacingan" + larangan cara rumahan yang melukai + dialog keluarga. Hari biasa naik lagi (non-outlier rata-rata 2.916, semua 0,9–3,5x). Topik kulit menular (kudis, panu) di slot 12/13 paling rendah; slot jam tidak sekuat hook.
 - **Hari tanpa postingan** menurunkan views mingguan: 17, 22, 23 Nov kosong; views 7 hari turun 53% dibanding minggu sebelumnya.
 - **Tren 25 Nov (hari kedua format 11 bagian)**: masih belum ada yang meledak; rentang 0,5–2,7x, rata-rata thread 1.019 views. Pemenang: hook "PENGUMUMAN:" tentang tubuh/makanan sehari-hari (hidung tersumbat bergantian 2,7x, tempe 1,7x). Hook "BAPAK, IBU GURU:" tentang emosi murid (wajah memerah) 0,6x; gigi hiu 0,5x. Komentar organik nyaris 0 (maks. 3). Dugaan: format 11 bagian atau hilangnya momentum setelah 2 hari kosong; pantau 3–5 hari lagi sebelum menyimpulkan.
 
@@ -49,8 +50,30 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 26 Nov: bromelain (lidah perih nanas), kelenjar ludah (ngiler), kompleks motorik migrasi (perut bunyi di kelas), melanosit (uban remaja), tuba Eustachius (telinga budeg karyawisata), lempeng pertumbuhan kaki (sepatu cepat sempit), bakteri usus besar (kentut di kelas), otot masseter (gertak gigi/bruksisme), kelenjar getah bening (benjolan leher setelah pilek).
 27 Nov: kasein (susu + jeruk), HPV kulit (kutil/kodok), Streptococcus mutans (ulat gigi; catatan: topik gigi berlubang sudah pernah dipakai sebelum 25 Nov, narator berbeda), memori kerja (doorway effect), saraf trigeminal (brain freeze), kutu rambut (pedikulosis), kelenjar kelopak mata (bintitan/hordeolum), sistem vestibular (mabuk perjalanan), otot siliaris (mata pegal layar).
 28 Nov: folikel rambut (rontok/telogen), beta-karoten (karotenemia/telapak kuning), bakteri anaerob lidah (bau mulut pagi), serat otot (DOMS/pegal class meeting), otot betis (kram malam), tungau Sarcoptes (skabies/kudis santri), Malassezia (panu), adenovirus (konjungtivitis/belekan), kuku jempol kaki (cantengan/kuku tumbuh ke dalam).
+29 Nov: isoaliin (bawang putih hijau di acar), papila filiformis (lidah geografis), tungau debu rumah (rinitis alergi/bersin pagi), sel mast (biduran/urtikaria), otot sternokleidomastoideus (salah bantal/tortikolis), Trichophyton (kutu air/tinea pedis), kelenjar keringat ekrin (biang keringat/miliaria), kulit liang telinga (otitis eksterna setelah renang), kulit bibir (bibir pecah karena dijilat).
 
 ## Log harian
+
+### 29 Nov 2026 (Minggu)
+- Followers Threads 76.352 (−10 dalam 7 hari; +16 dari 28 Nov).
+- 21–28 Nov: 60 postingan, rata-rata 7.505 views (median 1.254). Views akun 7 hari 975 rb (+110% vs minggu sebelumnya menurut Tebar). Klik akun 7 hari: 6.
+- Top 3 (7 hari, x usual): Otot Masseter/gertak gigi 168.722 (136,6x); Bakteri Anaerob Lidah/bau mulut pagi 142.944 (106,8x, <1 hari, 26 komentar organik, 72 repost, 263 share); serumen 47.141 (58x).
+- Kemarin (28 Nov), thread rata-rata 18.475 views (tanpa outlier bau mulut: 2.916, naik dari 1.553 pada 27 Nov). Top 3: bau mulut pagi 142.944 (106,8x); folikel rambut/rontok (PENGUMUMAN) 4.696 (3,5x); serat otot/DOMS class meeting 4.141 (3,1x, P.S. RPP) dan kram betis 4.087 (3,1x). Bottom 3: kudis santri 1.164 (0,9x, jembatan IG); panu 1.602 (1,2x, jembatan IG); beta-karoten telapak kuning 1.857 (1,4x).
+- Soft selling 7 hari (25 Nov 352, 27 Nov 417) rata-rata 385 vs guru to guru pertanyaan (21, 24, 26, 28 Nov: 426, 150, 354, 161) rata-rata 273 vs thread 7 hari sekitar 8.000. Thread ber-P.S. RPP kemarin (DOMS 4.141, belekan 2.963) di atas rata-rata non-outlier.
+- Otomatisasi komentar RPP: total 7 terpicu, 7 terkirim, 0 klik (tidak ada yang baru sejak 26 Nov 20.32 WIB).
+- Hari tanpa postingan (7 hari): 22 dan 23 Nov.
+- Pelajaran: outlier kedua format 11 bagian datang dari pola yang sama dengan Masseter: kebiasaan saat/sesudah tidur + label "jorok" + larangan cara rumahan yang melukai (kerik lidah pakai sendok) + adegan keluarga di meja makan. Slot 12.00/13.00 kemarin justru paling bawah: topik kulit menular (kudis, panu) kurang menyebar dibanding topik "semua orang mengalami". Hari ini 4 thread pola pemenang memakai keluhan umum sehari-hari (kutu air, biang keringat, telinga sakit setelah renang, bibir pecah) dengan larangan cara rumahan.
+- Postingan terjadwal (Tebar):
+  - 07.00 Isoaliin, bawang putih hijau di acar bukan racun (PENGUMUMAN)
+  - 08.00 Papila Filiformis, lidah geografis bukan kotor/jamur, jangan digosok garam (PENGUMUMAN)
+  - 09.00 Tungau Debu Rumah, bersin beruntun tiap pagi bukan masuk angin, jangan balsem (**P.S. RPP**)
+  - 10.00 Sel Mast, biduran bukan kemasukan angin, jangan dikerok
+  - 11.00 Otot Sternokleidomastoideus, salah bantal/tortikolis, jangan dikretek
+  - 12.00 Trichophyton, kutu air bukan jorok, jangan pasta gigi (**jembatan IG**)
+  - 13.00 Kelenjar Keringat Ekrin, biang keringat setelah upacara bukan jorok, jangan bedak tebal (**jembatan IG**)
+  - 14.00 Kulit Liang Telinga, otitis eksterna setelah renang bukan cengeng, jangan minyak/korek (**P.S. RPP**)
+  - 15.00 Kulit Bibir, bibir pecah karena dijilat bukan panas dalam, jangan dikelupas
+  - 16.00 Guru to guru (Minggu, tanpa promosi): ritual kecil sebelum Senin
 
 ### 28 Nov 2026 (Sabtu)
 - Followers Threads 76.336 (−28 dalam 7 hari; −10 dari 26 Nov).
