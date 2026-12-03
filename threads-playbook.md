@@ -42,6 +42,7 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 - **Tren 27 Nov (update 28 Nov)**: Masseter terus tumbuh ke 168 rb (221x). Hari biasa tanpa outlier naik: semua thread 1,1–3,4x, rata-rata 1.553. Hook "ANAK YANG ... BUKAN ANAK YANG JOROK. DAN ... JANGAN [cara rumahan berbahaya]" kini konsisten jadi 2 teratas harian (kutu rambut, kutil, sebelumnya ngiler, kaki bau). PENGUMUMAN tentang sensasi sesaat (brain freeze, nanas) cenderung paling bawah. Soft selling dan P.S. RPP: 0 komentar RPP baru sejak 26 Nov.
 - **Tren 28 Nov (update 29 Nov)**: outlier kedua dalam 3 hari: bau mulut pagi "bukan jorok, jangan dikerik sendok" 142.944 (106,8x) dalam kurang dari sehari. Dua outlier format 11 bagian sama-sama: tidur/bangun tidur + label "jorok/cacingan" + larangan cara rumahan yang melukai + dialog keluarga. Hari biasa naik lagi (non-outlier rata-rata 2.916, semua 0,9–3,5x). Topik kulit menular (kudis, panu) di slot 12/13 paling rendah; slot jam tidak sekuat hook.
 - **Tren 29 Nov (update 2 Des)**: bibir pecah "bukan panas dalam, jangan dikelupas" 33.288 (13,7x, 17 share) di slot 15.00, jauh di atas thread lain hari itu (0,4–1,9x). Menguatkan rumus label mitos ("panas dalam") + larangan cara rumahan + keluhan yang hampir semua orang alami. Slot 12/13 lagi-lagi bukan yang tertinggi (kutu air 1,9x, biang keringat 1,1x): hook lebih menentukan daripada jam. Guru to guru Minggu (ritual sebelum Senin) 834 views, tertinggi untuk slot 16.00 sejauh ini, tetap 0,3x.
+- **Tren 3 Des (update 4 Des)**: hari datar tanpa outlier (thread 0,5–2,4x, rata-rata 2.199, median 1.970). Pemenang lagi-lagi label mitos "panas dalam" + larangan (gusi berdarah 5.487, 2,4x). PENGUMUMAN tentang sensasi/zat (kapsaisin 0,5x, floaters 0,7x) dan cacar air boleh mandi (0,5x) paling bawah. Empat thread dengan P.S. RPP topikal (2–3 Des) semuanya di bawah median (0,5–0,8x), tetapi thread tanpa P.S. di slot sama juga rendah, jadi belum bisa disebut P.S. menekan views. Slot 16.00 pertanyaan guru Kamis 135 views (0,1x), terendah sejauh ini.
 - **Hari tanpa postingan** menurunkan views mingguan: 17, 22, 23 Nov kosong; views 7 hari turun 53% dibanding minggu sebelumnya.
 - **Tren 25 Nov (hari kedua format 11 bagian)**: masih belum ada yang meledak; rentang 0,5–2,7x, rata-rata thread 1.019 views. Pemenang: hook "PENGUMUMAN:" tentang tubuh/makanan sehari-hari (hidung tersumbat bergantian 2,7x, tempe 1,7x). Hook "BAPAK, IBU GURU:" tentang emosi murid (wajah memerah) 0,6x; gigi hiu 0,5x. Komentar organik nyaris 0 (maks. 3). Dugaan: format 11 bagian atau hilangnya momentum setelah 2 hari kosong; pantau 3–5 hari lagi sebelum menyimpulkan.
 
@@ -51,6 +52,7 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 26 Nov: bromelain (lidah perih nanas), kelenjar ludah (ngiler), kompleks motorik migrasi (perut bunyi di kelas), melanosit (uban remaja), tuba Eustachius (telinga budeg karyawisata), lempeng pertumbuhan kaki (sepatu cepat sempit), bakteri usus besar (kentut di kelas), otot masseter (gertak gigi/bruksisme), kelenjar getah bening (benjolan leher setelah pilek).
 27 Nov: kasein (susu + jeruk), HPV kulit (kutil/kodok), Streptococcus mutans (ulat gigi; catatan: topik gigi berlubang sudah pernah dipakai sebelum 25 Nov, narator berbeda), memori kerja (doorway effect), saraf trigeminal (brain freeze), kutu rambut (pedikulosis), kelenjar kelopak mata (bintitan/hordeolum), sistem vestibular (mabuk perjalanan), otot siliaris (mata pegal layar).
 28 Nov: folikel rambut (rontok/telogen), beta-karoten (karotenemia/telapak kuning), bakteri anaerob lidah (bau mulut pagi), serat otot (DOMS/pegal class meeting), otot betis (kram malam), tungau Sarcoptes (skabies/kudis santri), Malassezia (panu), adenovirus (konjungtivitis/belekan), kuku jempol kaki (cantengan/kuku tumbuh ke dalam).
+4 Des: batang rambut (bulu dicukur tidak tambah lebat), kelenjar minyak kulit kepala bayi (kerak susu/cradle cap, ubun-ubun boleh dikeramas), epiglotis (tersedak masih batuk, jangan colok jari/nasi), kornea (kelilipan, jangan kucek/jilat), tetrodotoksin (ikan buntal tahan panas), lendir hidung (mengupil, jangan cotton bud), hipotalamus (menendang selimut/termoregulasi tidur), molar pertama permanen (geraham 6 tahun bukan gigi susu), kutikula (menggigit kuku saat ulangan, jangan cabai), pita suara (suara guru habis/nodul, slot 16.00).
 3 Des: badan vitreus (floaters/"cacing mata", air sirih), laktase (intoleransi laktosa/mulas setelah susu), alveolus (tidur depan kipas/"paru-paru basah"), gingiva (gusi berdarah/"panas dalam"), virus varisela-zoster (cacar air boleh mandi), dermis (luka bakar knalpot/odol), keratin (keratosis pilaris/"kulit ayam"), kapsaisin (pedas tidak padam dengan air es), virus gondongan (blau, tetap masuk sekolah).
 2 Des: spora Clostridium botulinum (madu untuk bayi), refleks muntah (mual saat sikat gigi), aflatoksin (kacang berjamur digoreng), dentin (gigi ngilu minum es), vena bawah mata (lingkar hitam), sudut bibir (keilitis angularis), kulit tumit (tumit pecah), linamarin (singkong pahit), Staphylococcus aureus (impetigo/koreng "darah kotor").
 29 Nov: isoaliin (bawang putih hijau di acar), papila filiformis (lidah geografis), tungau debu rumah (rinitis alergi/bersin pagi), sel mast (biduran/urtikaria), otot sternokleidomastoideus (salah bantal/tortikolis), Trichophyton (kutu air/tinea pedis), kelenjar keringat ekrin (biang keringat/miliaria), kulit liang telinga (otitis eksterna setelah renang), kulit bibir (bibir pecah karena dijilat).
@@ -58,19 +60,27 @@ Aturan: narator = organ, zat, mikroba, area otak, atau proses tubuh ("aku"). Tid
 ## Eksperimen
 Aturan (sejak 29 Nov 2026, permintaan Devi): satu variabel per hari, sisanya pembanding; run besok mengisi hasil (menang/kalah/belum jelas). Masalah prioritas: komentar RPP mandek di 7 sejak 26 Nov (0 klik), slot 16.00 rata-rata 270–390 views.
 
+### 4 Des 2026: format slot 16.00 (postingan tunggal soft selling → thread 11 bagian bertema guru dengan ajakan RPP)
+- Hipotesis: slot 16.00 lemah (0,1–0,3x, 135–840 views) karena postingan tunggal huruf kecil tidak didorong algoritma seperti thread, dan ajakan RPP tidak terlihat karena hanya dibaca ±300 orang. Thread 11 bagian dengan narator tubuh yang dekat dengan guru (pita suara yang habis setiap Jumat) dan ajakan soft selling di akhir bagian 10 akan mendapat views setara thread biasa (≥1.000, ≥0,5x) dan memancing minimal 1 komentar RPP karena pembacanya guru.
+- Variabel: format slot 16.00 saja (soft selling Jumat tetap, isi ajakan sama dengan aturan soft selling: Devi yang membuat alat, RPP/LKPD/soal HOTS, ekspor Word, preview gratis, "Komentar RPP"). Pembanding: soft selling tunggal 16.00 sebelumnya (25 Nov 358, 27 Nov 425, 2 Des 256: rata-rata 346, 0 komentar RPP) dan 9 thread lain hari ini. P.S. RPP di 2 thread lain (09.00 epiglotis/tersedak, 14.00 geraham permanen) tetap gaya topikal ("mau dibantu bikin LKPD ... plus soal HOTS-nya?") sebagai pembanding letak/format, bukan variabel baru.
+- Metrik (48 jam): views dan x usual slot 16.00, komentar RPP dan klik otomatisasi (sebelum: 7 terpicu, 0 klik, terakhir 26 Nov), komentar organik.
+- Keputusan yang disiapkan: bila thread 16.00 ≥1.000 views tetapi tetap 0 komentar RPP, masalahnya bukan jangkauan melainkan ajakan/audiens: uji ajakan di bagian 1 tidak boleh (aturan), jadi usulkan ke Devi cara lain (mis. postingan khusus guru dengan pertanyaan + otomatisasi kata kunci yang lebih ringan seperti "LKPD", atau pin komentar). Bila views naik, pertahankan format thread guru untuk slot 16.00 di hari Senin/Rabu/Jumat.
+- Hasil: (diisi run 5 Des; nilai ulang 6 Des pada evaluasi mingguan)
+
 ### 3 Des 2026: replikasi P.S. terkait topik, kini dikaitkan dengan materi pelajaran
 - Hipotesis: data 2 Des baru ±20 jam dan hanya 2 thread, jadi belum cukup. Bila P.S. yang menyebut materi pelajaran yang sedang diajarkan (sistem pernapasan, kelarutan) dan menawarkan LKPD/soal HOTS-nya tetap 0 komentar RPP setelah 4 thread dalam 2 hari, maka masalahnya bukan bunyi P.S., melainkan letak (bagian 10 jarang dibaca) atau audiens (pembaca thread lebih banyak orang tua daripada guru).
 - Variabel: bunyi P.S. saja (letak tetap akhir bagian 10, tetap 2 thread, slot sama dengan 2 Des: 09.00 dan 14.00). Varian C1 di 09.00 Alveolus/kipas: "cerita ini nyambung ke materi sistem pernapasan. Mau bikin LKPD atau soal HOTS-nya tanpa mulai dari nol? Komentar RPP...". Varian C2 di 14.00 Kapsaisin: "Pedas ini bisa jadi praktikum kelarutan yang seru (air vs susu). Mau susun LKPD-nya lebih cepat? Komentar RPP...".
 - Pembanding: P.S. generik 29 Nov (0 komentar RPP), varian A/B 2 Des, dan 7 thread lain hari ini tanpa P.S.
 - Metrik: komentar RPP dan klik otomatisasi dalam 48 jam (stat sebelum: 7 terpicu, 0 klik), x usual views 09.00 dan 14.00 vs median thread hari ini.
 - Keputusan yang disiapkan: bila 2 Des + 3 Des total tetap 0 komentar RPP, run 4 Des menguji LETAK (P.S. dipindah ke bagian 11 pada 1 thread) atau format slot 16.00 (thread guru dengan P.S.), bukan bunyi lagi.
-- Hasil: (diisi run 4 Des; bila metrik belum 48 jam, nilai ulang 5 Des)
+- Hasil (dinilai 4 Des 05.10 WIB, ±20 jam; digabung dengan 2 Des ±44 jam): **kalah** untuk variabel bunyi P.S. 0 komentar RPP baru, 0 klik otomatisasi (tetap 7 terpicu, 7 terkirim, 0 klik; terakhir 26 Nov). Views: C1 alveolus 1.527 (0,7x), C2 kapsaisin 1.143 (0,5x) vs median thread hari itu 1.970. Total 4 thread P.S. topikal dalam 2 hari = 0 komentar RPP. Kesimpulan: mengganti bunyi P.S. tidak cukup; variabel berikutnya format/letak (lihat 4 Des).
 
 ### 2 Des 2026: bunyi P.S. RPP dikaitkan dengan topik thread
 - Hipotesis: P.S. generik ("waktunya habis di administrasi") tidak memicu komentar RPP karena tidak menawarkan sesuatu yang konkret. P.S. yang menawarkan hasil spesifik dari topik thread itu (contoh soal HOTS / LKPD tentang topik ini) akan memancing minimal 1 komentar RPP.
 - Variabel: bunyi P.S. (letak tetap di akhir bagian 10, jumlah tetap 2 thread). Varian A "mau contoh soal HOTS tentang jamur dan aflatoksin seperti cerita ini? Komentar RPP..." di 09.00 (aflatoksin). Varian B "Kalau Bapak/Ibu mau bikin LKPD dari topik ini (zat pertahanan pada tumbuhan), komentar RPP..." di 14.00 (singkong).
 - Pembanding: baseline 29 Nov (P.S. generik di 09.00 dan 14.00: 0 komentar RPP, x usual 1,4x) dan 7 thread lain hari ini tanpa P.S. (untuk memastikan P.S. tidak menekan views).
 - Metrik: komentar RPP dan klik otomatisasi dalam 48 jam (stat sebelum: 7 terpicu, 0 klik), x usual views 09.00 dan 14.00 dibanding median thread hari ini, komentar organik.
+- Hasil akhir (dinilai 4 Des, ±44 jam): **kalah**. 0 komentar RPP, 0 klik; aflatoksin 1.416 (0,6x), singkong 1.733 (0,8x) vs median hari itu 1.639.
 - Hasil sementara (dinilai 3 Des 05.10 WIB, metrik baru ±20 jam): **belum jelas, cenderung kalah**. 0 komentar RPP baru dan 0 klik (otomatisasi tetap 7 terpicu, 7 terkirim, 0 klik; terakhir 26 Nov). Views: varian A aflatoksin 1.380 (0,6x) dan varian B singkong 1.709 (0,7x) vs median thread hari itu 1.631; P.S. tidak tampak menekan views. Nilai ulang 4 Des (48 jam) bersama replikasi 3 Des.
 
 ### 29 Nov 2026: baseline (bukan eksperimen)
@@ -82,6 +92,29 @@ Aturan (sejak 29 Nov 2026, permintaan Devi): satu variabel per hari, sisanya pem
 (Entri pertama ditulis Minggu, 6 Des 2026.)
 
 ## Log harian
+
+### 4 Des 2026 (Jumat)
+- Followers Threads 76.313 (−33 dalam 7 hari; −12 dari 3 Des). Turun pelan setiap hari sejak 28 Nov (76.354).
+- 26 Nov–3 Des: 60 postingan tugas, rata-rata 8.036 views (median 1.706); tanpa outlier >20x (Masseter, bau mulut): 2.565. Views akun 7 hari 928 rb (+189% vs minggu sebelumnya menurut Tebar, didorong 2 outlier 26 dan 28 Nov). Views harian: 2 Des 27.948. Klik akun 7 hari: 7 (1 pada 2 Des).
+- Top 3 (7 hari, x usual): Otot Masseter 169.029 (135,7x); bau mulut pagi 164.308 (119,6x); bibir pecah 33.324 (13,7x).
+- Kemarin (3 Des, metrik ±15–22 jam): thread rata-rata 2.199 (median 1.970), tanpa outlier. Top 3: gusi berdarah "bukan panas dalam" 5.487 (2,4x, 2 komentar organik); luka knalpot 2.625 (1,1x, jembatan IG); gondongan blau 2.211 (1,0x). Bottom 3: cacar air boleh mandi 1.071 (0,5x, 2 komentar organik); kapsaisin/air es (PENGUMUMAN) 1.143 (0,5x, P.S. C2); alveolus/kipas 1.527 (0,7x, P.S. C1). 2 Des (±44 jam) rata-rata thread 1.777, madu bayi tetap teratas 3.255 (1,4x).
+- Soft selling vs biasa: soft selling tunggal 7 hari (26 Nov 357 bukan soft, 27 Nov 425, 2 Des 256) rata-rata ±340 vs thread non-outlier ±2.500. Guru to guru Kamis (kelas jam terakhir) 135 views (0,1x), 0 balasan.
+- Otomatisasi komentar RPP: total 7 terpicu, 7 terkirim, 0 klik; tidak ada yang baru sejak 26 Nov (8 hari).
+- Hari tanpa postingan (7 hari): 30 Nov dan 1 Des.
+- Hasil eksperimen kemarin (P.S. topikal + materi pelajaran, C1/C2): kalah; bersama 2 Des, 4 thread P.S. topikal = 0 komentar RPP.
+- Eksperimen hari ini: format slot 16.00 diganti dari postingan tunggal menjadi thread 11 bagian bertema guru (pita suara) dengan ajakan soft selling di akhir bagian 10.
+- Pelajaran: label mitos "panas dalam" kembali jadi pemenang hari tanpa outlier (gusi, sebelumnya bibir pecah dan sudut bibir). PENGUMUMAN tentang sensasi (pedas, floaters) tetap lemah. Ajakan RPP lewat P.S. sudah 6 hari dengan 3 bunyi berbeda tanpa hasil; perlu perubahan yang lebih besar (format/audiens), dan bila tetap 0 sampai evaluasi Minggu, usulkan cara lain ke Devi.
+- Postingan terjadwal (Tebar):
+  - 07.00 Batang Rambut, bulu dicukur tidak tambah lebat, kumis pertama jangan ditertawakan (PENGUMUMAN)
+  - 08.00 Kelenjar Minyak Kulit Kepala Bayi, kerak susu bukan jorok, jangan dikerok kuku
+  - 09.00 Epiglotis, tersedak masih batuk jangan dicolok jari/ditelan nasi (**P.S. RPP varian D1: LKPD "kenapa kita tersedak" + soal HOTS, sistem pernapasan**)
+  - 10.00 Kornea, kelilipan bukan cengeng, jangan dikucek/dijilat/dicongkel
+  - 11.00 Tetrodotoksin, ikan buntal tidak aman setelah dimasak (PENGUMUMAN)
+  - 12.00 Lendir Hidung, mengupil bukan jorok, jangan cotton bud/dibentak depan tamu (**jembatan IG**)
+  - 13.00 Hipotalamus, menendang selimut bukan bandel, jangan dibungkus selimut tebal (**jembatan IG**)
+  - 14.00 Gigi Geraham Pertama Permanen, bukan gigi susu, jangan dibiarkan berlubang (**P.S. RPP varian D2: LKPD "hitung gigimu sendiri" + soal HOTS, sistem pencernaan**)
+  - 15.00 Kutikula, menggigit kuku saat ulangan bukan jorok, jangan dioles cabai
+  - 16.00 **EKSPERIMEN** Pita Suara, suara guru habis tiap Jumat bukan kurang semangat (thread 11 bagian; **soft selling Jumat di akhir bagian 10: "P.S. guru to guru ... komentar RPP"**)
 
 ### 3 Des 2026 (Kamis)
 - Followers Threads 76.325 (−11 dalam 7 hari; −8 dari 2 Des). Turun pelan sejak 28 Nov (76.354).
