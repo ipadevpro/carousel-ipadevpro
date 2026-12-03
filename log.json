@@ -749,6 +749,46 @@
       "soft_selling": false,
       "design": "v2",
       "note": "slide 5 kuning penuh; FB: info buku di Instagram @ipadevpro; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-04",
+      "track": "A",
+      "thread_title": "Gingiva / Si Kerah Merah Muda (anak yang gusinya berdarah saat sikat gigi bukan karena \"panas dalam\", bagian yang berdarah justru jangan berhenti disikat)",
+      "thread_platform_id": "18184774678431927",
+      "thread_views_at_conversion": 5487,
+      "ig_scheduled_at": "2026-12-04T07:47:00+07:00",
+      "ig_post_id": "1e7ee0da-4785-4c82-babe-d05c38a999f8",
+      "fb_post_id": "8536bc1a-3d2c-4f21-a9aa-fe11ffcc51ee",
+      "folder": "2026-12-04-gusi-berdarah",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "Jumat, tanpa soft selling; digeser ke 07:47 WIB karena Reel duri ikan @ipadevpro sudah terjadwal 06:47 WIB; kartu CTA memuat ajakan kirim ke orang tua/wali kelas; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-04",
+      "track": "A2",
+      "thread_title": "Trichophyton / Si Penghuni Sela Jari (anak yang sela jari kakinya gatal, putih, dan mengelupas bukan anak yang jorok, kakinya jangan diolesi pasta gigi)",
+      "thread_platform_id": "18111314876346974",
+      "thread_views_at_conversion": 3638,
+      "ig_scheduled_at": "2026-12-04T15:47:00+07:00",
+      "ig_post_id": "713779fc-c479-4dfa-9524-104ce8a7158c",
+      "fb_post_id": "4e9fa45c-5ff2-43d5-ac8b-f9d8252a9193",
+      "folder": "2026-12-04-kutu-air",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "label \"jorok\" + larangan pengobatan rumahan; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-04",
+      "track": "C",
+      "topic": "Mengajak murid pendiam bicara tanpa membuatnya malu (judul: Mengajak murid pendiam bicara.)",
+      "ig_scheduled_at": "2026-12-04T20:13:00+07:00",
+      "ig_post_id": "fb331ce9-21f7-4872-8954-5a60563d7598",
+      "fb_post_id": "7dcccd59-0cc9-45f6-a66f-766645590438",
+      "folder": "2026-12-04-tips-murid-pendiam",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "kartu DM RPP sudut pertanyaan pemantik + LKPD diskusi berpasangan; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
     }
   ]
 }
