@@ -102,7 +102,7 @@ S.append(page(5, f'''
 S.append(page(6, f'''
 <div class="title">Simpan, lalu coba di {hl("kelas berikutnya.")}</div>
 <div class="g24"></div>
-<div class="lead grey">Kirim ke rekan guru yang punya murid pendiam di kelasnya. Follow @ipadevpro untuk trik kelas berikutnya.</div>
+<div class="lead grey">Kirim ke rekan guru yang punya murid pendiam di kelasnya. Follow @ipadevpro untuk trik kelas lainnya.</div>
 <div class="grow"></div>
 <div class="card"><div class="lead" style="font-weight:800;font-size:40px;line-height:1.2">Mau menyiapkan pertanyaan pemantik dan LKPD diskusi berpasangan lebih cepat?</div>
 <div class="g16"></div><div class="small">DM saya kata <b style="color:#1B1B1F">RPP</b>, nanti saya kirim link preview gratis generator RPP, LKPD &amp; soal HOTS buatan saya.</div></div>'''))
