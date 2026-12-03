@@ -100,7 +100,7 @@ S.append(page(5, f'''
 <div class="text" style="font-size:32px;line-height:1.35"><b>Teman:</b> sudah bicara berdua dulu?</div><div class="g8"></div>
 <div class="text" style="font-size:32px;line-height:1.35"><b>Pertanyaan:</b> aman untuk dijawab?</div></div>'''))
 S.append(page(6, f'''
-<div class="title">Simpan, lalu coba di {hl("kelas besok pagi.")}</div>
+<div class="title">Simpan, lalu coba di {hl("kelas berikutnya.")}</div>
 <div class="g24"></div>
 <div class="lead grey">Kirim ke rekan guru yang punya murid pendiam di kelasnya. Follow @ipadevpro untuk trik kelas berikutnya.</div>
 <div class="grow"></div>
