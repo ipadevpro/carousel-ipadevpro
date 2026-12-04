@@ -21,6 +21,6 @@ Tandai [x] setelah dipakai, beserta tanggal.
 - [x] (2026-11-26) Guru yang lelah: merawat diri supaya tetap bisa hadir untuk murid
 - [x] (2026-11-28) Murid yang selalu duduk paling belakang: mungkin ia sedang mencari tempat aman, bukan menghindar
 - [x] Menjelang pembagian rapor: angka di rapor dibaca orang tua, kalimat wali kelas dibaca anak (2026-12-03)
-- [ ] Murid yang paling cepat selesai mengerjakan tugas: ia juga butuh diperhatikan, bukan hanya diberi tugas tambahan
+- [x] (2026-12-05) Murid yang paling cepat selesai mengerjakan tugas: ia juga butuh diperhatikan, bukan hanya diberi tugas tambahan
 - [ ] Murid yang jarang ditelepon orang tuanya: siapa yang bertanya bagaimana harinya?
 - [ ] Guru baru di tahun pertama: tidak apa-apa belum tahu semuanya
