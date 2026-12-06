@@ -73,6 +73,9 @@ Satu baris per carousel, diisi otomatis setelah carousel tayang minimal 24 jam. 
 | 2026-12-04 07:47 | A | Gingiva / Si Kerah Merah Muda (gusi berdarah saat sikat gigi bukan panas dalam, bagian yang berdarah jangan berhenti disikat) | 5.715 (5.487 saat dikonversi) | reach 428 / views 808 | 9 | 0 | 4 | 2 | 0 follows (0,00 per 1.000 views); 0,8x views biasa; tayang 07:47 karena Reel duri ikan di 06:47; metrik Tebar per 2026-12-06 05:14 WIB |
 | 2026-12-04 15:47 | A2 | Trichophyton / Si Penghuni Sela Jari (kutu air bukan anak yang jorok, jangan diolesi pasta gigi) | 3.645 (3.638 saat dikonversi) | reach 548 / views 984 | 0 | 0 | 1 | 0 | 0 follows; 1,0x views biasa; ajakan kirim ke guru olahraga/pembina pramuka tidak menaikkan shares (0); metrik Tebar per 2026-12-06 05:14 WIB |
 | 2026-12-04 20:13 | C | Mengajak murid pendiam bicara | - | reach 159 / views 386 | 0 | 0 | 3 | 0 | 0 follows; 0,4x views biasa; kartu DM RPP: tidak ada pemicu baru (terakhir 30 Nov); metrik Tebar per 2026-12-06 05:14 WIB |
+| 2026-12-05 06:47 | A | Hipotalamus / Si Termostat (anak yang selalu menendang selimut saat tidur bukan anak yang bandel, jangan dibungkus selimut tebal plus kaus kaki) | 25.400 (6.732 saat dikonversi) | reach 557 / views 1.091 | 8 | 0 | 2 | 1 | 0 follows (0,00 per 1.000 views); 1,1x views biasa; soft selling sudut modul ajar semester genap: 0 komentar RPP, otomatisasi tidak terpicu; metrik Tebar per 2026-12-07 05:14 WIB |
+| 2026-12-05 15:47 | A2 | Kuku Jempol Kaki / Si Perisai Ujung Kaki (cantengan bukan anak yang jorok, jangan dicungkil silet) | 2.884 (2.879 saat dikonversi) | reach 283 / views 564 | 3 | 0 | 1 | 1 | 1 follow (1,77 per 1.000 views); 0,6x views biasa; metrik Tebar per 2026-12-07 05:14 WIB |
+| 2026-12-05 20:13 | B | Yang paling cepat selesai | - | reach 170 / views 448 | 8 | 0 | 0 | 2 | 0 follows; 0,4x views biasa; metrik Tebar per 2026-12-07 05:14 WIB |
 
 ## Reels (dibuat di luar pipeline, hanya dicatat)
 
@@ -126,6 +129,24 @@ Satu baris per carousel, diisi otomatis setelah carousel tayang minimal 24 jam. 
 | 2026-12-04 06:47 | Duri ikan nyangkut di tenggorokan anak? Jangan didorong nasi | 69.158 | 87.544 | 887 | 59 | 916 | 604 | 91,2x views biasa, Reel dan konten terbesar sejak Faring 2 Nov; rata-rata tonton 16 detik, skip rate 40%; follows akun 65 pada 4 Des (biasanya 12-30); follows per post tidak dilaporkan untuk Reels; metrik Tebar per 2026-12-06 05:14 WIB |
 
 ## Ringkasan mingguan (diisi tiap Senin)
+
+### Senin, 2026-12-07 (periode 30 Nov sampai 6 Des, WIB; metrik Tebar per 7 Des 05:14 WIB, konten 6 Des masih early; tidak ada carousel 30 Nov-1 Des karena run tidak berjalan)
+
+| Format | Jumlah | Rata-rata reach | Rata-rata saves | Rata-rata shares | Rata-rata komentar | Follows | Follows per 1.000 views |
+|---|---|---|---|---|---|---|---|
+| Reels | 2 (palang peninggi, duri ikan) | 37.586 | 495,5 | 332,0 | 33,0 | tidak dilaporkan Tebar untuk Reels (follows akun 65 pada 4 Des) | - |
+| Carousel A (pagi) | 5 (Bibir pecah, Rambut rontok, Gusi, Selimut, Tidur siang) | 538 | 3,8 | 1,4 | 0,0 | 0 | 0,00 |
+| Carousel A2 (sore) | 5 (Kram betis, Telinga renang, Kutu air, Cantengan, Kepala peyang) | 657 | 4,0 | 1,6 | 0,0 | 4 | 0,67 |
+| Carousel B (renungan) | 2 (Catatan rapor, Cepat selesai) | 479 | 3,0 | 2,0 | 2,0 | 0 | 0,00 |
+| Carousel C (tips) | 3 (Umpan balik, Murid pendiam, Supervisi) | 205 | 2,0 | 0,0 | 0,0 | 0 | 0,00 |
+
+- 3 konten terbaik: Reel duri ikan (4 Des; 91.764 views, 92,9x, 974 saves, 646 shares, followers akun +47 hari itu); Reel palang peninggi (3 Des; 3.731 views, 3,8x); A2 Kepala peyang (6 Des; 1.776 views, 1,7x early, 1 follow) bersama A2 Kram betis (2 Des; 2.034 views, 2,1x, 1 follow).
+- Followers IG: 30.397 (29 Nov) ke 30.484 (6 Des), +87 (minggu sebelumnya +75); follows akun 171 / unfollows 78 dalam 7 hari. FB Page Padevi: tetap 1 follower, views 7 hari 3.
+- Follows per 1.000 views per jalur: A 0,00; A2 0,67; B 0,00; C 0,00; Reels tidak dilaporkan per post.
+- Ketukan link bio: 0 sepanjang minggu. Klik link otomatisasi RPP: IG komentar RPP 2 terpicu / 2 terkirim / 2 klik (terakhir 30 Nov), DM kata kunci 2 / 2 / 1 klik (terakhir 30 Nov), Threads komentar RPP 7 / 7 / 0 klik (terakhir 26 Nov). Tidak ada pemicu baru minggu ini walau C dan A Sabtu membawa ajakan RPP.
+- Desain v2 vs lama: semua carousel v2; median kali lipat views carousel minggu ini 0,9x. Desain tidak lagi pembeda; yang membedakan adalah format (Reel jauh di atas carousel) dan slot (A2 sore satu-satunya jalur carousel yang menghasilkan follows).
+- Rekomendasi: perbanyak topik bayi/balita dengan label pada orang tua plus larangan cara rumahan (pola Reel duri ikan dan A2 peyang), dan pertimbangkan mengubah satu slot C atau B per minggu menjadi carousel format A, karena C dan B 0 follows dan reach C rata-rata hanya 205.
+
 
 ### Senin, 2026-11-03 (periode 27 Okt sampai 2 Nov, WIB)
 
@@ -294,3 +315,9 @@ Satu baris per carousel, diisi otomatis setelah carousel tayang minimal 24 jam. 
   Pola pemenang (14 hari): (1) Reel mitos parenting dengan larangan jelas: duri ikan 87.544 views (91,2x), follows akun 65 dalam sehari dan followers +47 pada 4 Des; (2) A2 sore dengan label + situasi konkret tetap menghasilkan follow walau views kecil: cantengan 2,33/1.000 (early), telinga renang 1,80/1.000, kram betis 0,53/1.000; (3) di Threads, topik bayi/balita dengan label pada orang tua ("bundanya salah", "manja") sedang melonjak: peyang 34,4x dan tidur siang 27,8x dalam sehari.
   Pola lemah: (1) A pagi lima hari terakhir 0 follows (rambut rontok, bibir pecah, gusi berdarah, selimut 0,8-0,9x); (2) jalur C (0,4x, 0 follows) dan B (cepat selesai 0,3x early) tetap rendah; (3) soft selling: tidak ada komentar/DM RPP baru sejak 30 Nov, ketukan link bio 0.
   Pelajaran hari ini: lonjakan views Threads tidak lagi menular ke A pagi, sedangkan Reel mitos parenting dengan larangan tegas yang mendatangkan followers. Karena itu A pagi memakai thread yang paling dekat dengan pola Reel (larangan dibentak pada kebiasaan rumah yang dialami hampir semua orang tua), dan A2 menguji topik bayi untuk pertama kali; bandingkan follows per 1.000 views keduanya besok.
+
+
+- 2026-12-07 (Senin, tanggal WIB; sesi mulai 05:13 WIB). Jalur A Candida albicans / Si Bercak Susu (thread "bayi yang lidahnya putih tebal bukan selalu karena sisa susu, jangan dikerok keras pakai kain atau kuku" terbit 6 Des, 32.209 views, 16x; 06:47 WIB, tanpa soft selling karena Senin). Jalur A2 Bilirubin / Si Kuning Sisa (thread bayi kuning "bukan karena bundanya kebanyakan makan kunyit, jangan hanya dijemur" terbit 6 Des, 18.142 views, 9x; 15:47 WIB). Jalur C "Diferensiasi tanpa tiga RPP" (20:13 WIB, kartu DM RPP). Semua terjadwal di Tebar (IG + FB Page Padevi), tidak ada post gagal/partial.
+  Pola pemenang (14 hari): (1) topik bayi/balita dengan label pada orang tua ("bundanya salah") + larangan cara rumahan: A2 Kepala peyang 1,7x dan 1 follow, dan tiga thread bayi teratas di Threads 6 Des (peyang 74 rb, lidah putih 32 rb, bayi kuning 18 rb); (2) slot A2 sore konsisten menghasilkan follows (4 follows dalam 5 hari, 0,67/1.000) walau views kecil; (3) Reel mitos parenting dengan larangan jelas (duri ikan 92,9x).
+  Pola lemah: (1) A pagi 0 follows enam hari berturut-turut (bibir pecah, rambut rontok, gusi, selimut, tidur siang) walau thread sumbernya besar; (2) C (0,3-0,6x) dan B (0,4x) 0 follows; (3) soft selling tanpa pemicu baru sejak 30 Nov, ketukan link bio 0.
+  Pelajaran hari ini: pola bayi yang membuat A2 peyang menghasilkan follow kini dipakai di kedua slot (lidah putih bayi pagi, bayi kuning sore), jadi besok terlihat apakah kelemahan A pagi disebabkan topik atau jam tayang. Kartu CTA A/A2 mengajak kirim ke keluarga yang punya bayi, penerima spesifik yang paling dekat dengan pola share Reel duri ikan.
