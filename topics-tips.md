@@ -12,7 +12,7 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-12-02 Umpan balik yang dibaca murid: 3 cara memberi komentar di tugas
 - [x] 2026-12-04 Mengajak murid pendiam bicara tanpa membuatnya malu
 - [x] 2026-12-06 Menyiapkan supervisi tanpa begadang: 3 hal yang perlu ada di modul ajar
-- [ ] Diferensiasi tanpa membuat 3 RPP: satu kegiatan, tiga tingkat tantangan
+- [x] 2026-12-07 Diferensiasi tanpa membuat 3 RPP: satu kegiatan, tiga tingkat tantangan
 - [ ] Remedial yang tidak terasa hukuman: 3 ide
 - [ ] Mengelola waktu di kelas: trik timer dan tanda transisi
 - [ ] Pertanyaan pemantik yang membuat murid penasaran di awal bab
