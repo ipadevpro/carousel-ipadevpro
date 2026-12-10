@@ -14,7 +14,7 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-12-06 Menyiapkan supervisi tanpa begadang: 3 hal yang perlu ada di modul ajar
 - [x] 2026-12-07 Diferensiasi tanpa membuat 3 RPP: satu kegiatan, tiga tingkat tantangan
 - [x] 2026-12-09 Remedial yang tidak terasa hukuman: 3 ide
-- [ ] Mengelola waktu di kelas: trik timer dan tanda transisi
+- [x] 2026-12-11 Mengelola waktu di kelas: trik timer dan tanda transisi
 - [ ] Pertanyaan pemantik yang membuat murid penasaran di awal bab
 - [ ] Asesmen formatif 2 menit: 3 cara cek pemahaman tanpa kertas
 - [ ] Menghafal nama murid baru dengan cepat
