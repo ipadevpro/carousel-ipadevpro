@@ -24,6 +24,6 @@ Tandai [x] setelah dipakai, beserta tanggal.
 - [x] (2026-12-05) Murid yang paling cepat selesai mengerjakan tugas: ia juga butuh diperhatikan, bukan hanya diberi tugas tambahan
 - [x] (2026-12-08) Murid yang jarang ditelepon orang tuanya: siapa yang bertanya bagaimana harinya? (judul: Bagaimana harimu?)
 - [x] (2026-12-10) Guru baru di tahun pertama: tidak apa-apa belum tahu semuanya (judul: Kamu belum tahu semuanya.)
-- [ ] Murid yang tidak pernah mengangkat tangan tapi selalu memperhatikan: diam juga cara belajar
+- [x] (2026-12-12) Murid yang tidak pernah mengangkat tangan tapi selalu memperhatikan: diam juga cara belajar (judul: Ia tidak pernah angkat tangan.)
 - [ ] Rapat orang tua: mungkin orang tua juga gugup bertemu guru
 - [ ] Akhir semester: guru juga boleh menutup buku nilai dengan lega
