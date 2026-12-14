@@ -1109,6 +1109,46 @@
       "soft_selling": true,
       "design": "v2",
       "note": "contoh pertanyaan dari bab IPA (perubahan wujud, gerak); kartu DM RPP sudut modul ajar untuk bab baru; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-15",
+      "track": "A",
+      "thread_title": "Selaput Otak / Si Pembungkus Tiga Lapis (anak yang demam tinggi, sakit kepala hebat, muntah, dan lehernya kaku bukan sedang masuk angin berat, jangan dikerok lalu ditidurkan sampai besok pagi; meningitis)",
+      "thread_platform_id": "18181624483458110",
+      "thread_views_at_conversion": 31837,
+      "ig_scheduled_at": "2026-12-15T06:47:00+07:00",
+      "ig_post_id": "b70d0b2b-3bf3-4995-9ea4-53ca9aa9d7ca",
+      "fb_post_id": "161d283d-4e50-4a6d-a96c-e661fc4bec8d",
+      "folder": "2026-12-15-meningitis",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "Selasa, SOFT_SELLING True, sudut soal HOTS sistem saraf; pola Torsio (label masuk angin + larangan kerok + langkah guru di UKS); maskot baru selaput otak tiga lapis; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-15",
+      "track": "A2",
+      "thread_title": "Sel Beta / Si Pembuka Pintu Gula (anak yang tiba-tiba sering pipis, haus terus, dan makin kurus bukan tanda cacingan, jangan cuma diberi obat cacing atau dikurangi minumnya; diabetes tipe 1)",
+      "thread_platform_id": "18118814957611042",
+      "thread_views_at_conversion": 6415,
+      "ig_scheduled_at": "2026-12-15T15:47:00+07:00",
+      "ig_post_id": "4cc2cf8e-23e8-46e2-96e4-c6460b0d554f",
+      "fb_post_id": "5a37c3f2-3e3e-406e-af9b-af21a6cc4a0e",
+      "folder": "2026-12-15-diabetes-anak",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "carousel dibuat run 12 Des (folder 2026-12-12-diabetes-anak) tapi tidak dijadwalkan; dipindah ke folder 15 Des dan dirender ulang dengan SOFT_SELLING False; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-15",
+      "track": "B",
+      "topic": "Murid yang tidak pernah mengangkat tangan tapi selalu memperhatikan: diam juga cara belajar (judul: Ia tidak pernah angkat tangan.)",
+      "ig_scheduled_at": "2026-12-15T20:13:00+07:00",
+      "ig_post_id": "27dec6d7-2b0b-4541-b838-0407b2cd755c",
+      "fb_post_id": "aa70cf57-970c-43b6-98b7-777073bea49e",
+      "folder": "2026-12-15-buku-tidak-angkat-tangan",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "carousel dibuat run 12 Des, dipakai tanpa perubahan; slide 5 kuning; buku diarahkan ke postingan tersemat; FB: info buku di Instagram @ipadevpro; dijadwalkan lewat Tebar"
     }
   ]
 }
