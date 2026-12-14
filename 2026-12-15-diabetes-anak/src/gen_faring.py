@@ -114,7 +114,7 @@ SERI = 'Seri Jangan Dulu'   # nama seri tetap untuk semua carousel jalur A
 hl = lambda t: f'<span class="hl">{t}</span>'
 SWIPE_A = '<div class="foot">Geser untuk tahu kenapa →</div>'
 
-SOFT_SELLING = True   # Sabtu 12 Des 2026 (WIB, tanggal tayang)
+SOFT_SELLING = False   # A2 sore Selasa 15 Des 2026: tanpa promosi produk
 RPP_LINE = '<div class="g16"></div><div class="rpp">Mau mengangkat kasus seperti ini jadi soal HOTS sistem ekskresi? <b>Komentar RPP</b>, saya kirim link preview gratis generatornya lewat DM.</div>' if SOFT_SELLING else ''
 
 # ===== Sel Beta / Si Pembuka Pintu Gula (thread Threads 11 Des 2026) =====
