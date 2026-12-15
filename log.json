@@ -1149,6 +1149,46 @@
       "soft_selling": false,
       "design": "v2",
       "note": "carousel dibuat run 12 Des, dipakai tanpa perubahan; slide 5 kuning; buku diarahkan ke postingan tersemat; FB: info buku di Instagram @ipadevpro; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-16",
+      "track": "A",
+      "thread_title": "Merkaptan / Si Bau Penjaga (PENGUMUMAN: kalau tercium bau gas elpiji di dapur, jangan menyalakan atau mematikan saklar lampu, jangan menyalakan kipas angin, jangan mencoba menyalakan kompor sekali lagi)",
+      "thread_platform_id": "18042604985657928",
+      "thread_views_at_conversion": 62689,
+      "ig_scheduled_at": "2026-12-16T06:47:00+07:00",
+      "ig_post_id": "ad77c740-dc8b-4d0e-b7eb-f9a6c9cdfb01",
+      "fb_post_id": "637340b9-4c5f-4614-ae0c-7d7b6f994e30",
+      "folder": "2026-12-16-gas-elpiji",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "Rabu, SOFT_SELLING False; format PENGUMUMAN IPA/lab seperti Air raksa; maskot baru awan bau merkaptan; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-16",
+      "track": "A2",
+      "thread_title": "Glomerulus / Si Saringan Mungil (anak yang pipisnya seperti teh dan wajahnya sembap beberapa minggu setelah radang tenggorokan bukan karena kurang minum, jangan diberi jamu peluruh kencing atau dipaksa minum bergalon-galon; glomerulonefritis pascastreptokokus)",
+      "thread_platform_id": "18099980570659632",
+      "thread_views_at_conversion": 5124,
+      "ig_scheduled_at": "2026-12-16T15:47:00+07:00",
+      "ig_post_id": "0faa9a87-4c40-4e58-adc1-8ddea09f4be0",
+      "fb_post_id": "a57ffd96-e638-42de-a10c-1ef1c9bb1a4e",
+      "folder": "2026-12-16-pipis-teh",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "pola anak usia sekolah + label 'kurang minum' + larangan cara rumahan + langkah guru (sistem ekskresi); maskot baru ginjal kecil; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-16",
+      "track": "C",
+      "topic": "Asesmen formatif 2 menit: 3 cara cek pemahaman tanpa kertas (judul: Siapa yang belum paham? Cek dalam dua menit.)",
+      "ig_scheduled_at": "2026-12-16T20:13:00+07:00",
+      "ig_post_id": "1457474e-49b9-4c22-9c9f-2cee8b64a31c",
+      "fb_post_id": "6451a84d-bdaa-4aff-a74c-19a2457dc908",
+      "folder": "2026-12-16-tips-cek-pemahaman",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "hook berbentuk pertanyaan (uji); contoh pernyataan miskonsepsi IPA (es mencair); kartu DM RPP sudut langkah cek pemahaman di RPP; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
     }
   ]
 }
