@@ -25,5 +25,5 @@ Tandai [x] setelah dipakai, beserta tanggal.
 - [x] (2026-12-08) Murid yang jarang ditelepon orang tuanya: siapa yang bertanya bagaimana harinya? (judul: Bagaimana harimu?)
 - [x] (2026-12-10) Guru baru di tahun pertama: tidak apa-apa belum tahu semuanya (judul: Kamu belum tahu semuanya.)
 - [x] (2026-12-15) Murid yang tidak pernah mengangkat tangan tapi selalu memperhatikan: diam juga cara belajar (judul: Ia tidak pernah angkat tangan.) Dibuat run 12 Des, baru tayang 15 Des
-- [ ] Rapat orang tua: mungkin orang tua juga gugup bertemu guru
+- [x] (2026-12-17) Rapat orang tua: mungkin orang tua juga gugup bertemu guru (judul: Orang tua juga gugup.)
 - [ ] Akhir semester: guru juga boleh menutup buku nilai dengan lega
