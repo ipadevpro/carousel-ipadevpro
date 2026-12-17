@@ -17,7 +17,7 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-12-11 Mengelola waktu di kelas: trik timer dan tanda transisi
 - [x] 2026-12-13 Pertanyaan pemantik yang membuat murid penasaran di awal bab
 - [x] 2026-12-16 Asesmen formatif 2 menit: 3 cara cek pemahaman tanpa kertas
-- [ ] Menghafal nama murid baru dengan cepat
+- [x] 2026-12-18 Menghafal nama murid baru dengan cepat
 - [ ] Membuat refleksi akhir pelajaran yang tidak dijawab "seru, Bu"
 - [ ] Rubrik penilaian sederhana untuk proyek: 3 kolom yang cukup
 - [ ] Komunikasi dengan orang tua lewat WhatsApp: 3 kebiasaan kecil yang mencegah salah paham
