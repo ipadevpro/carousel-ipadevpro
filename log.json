@@ -1269,6 +1269,46 @@
       "soft_selling": true,
       "design": "v2",
       "note": "hook pertanyaan kedua kali; dikaitkan dengan persiapan semester depan; kartu DM RPP sudut modul ajar pertemuan pertama; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-19",
+      "track": "A",
+      "thread_title": "Imunoglobulin E / Si Alarm yang Salah Sasaran (murid yang bibirnya bengkak dan sesak setelah jajan kue kacang bukan masuk angin atau \"kaget\"; jangan cuma dioles minyak kayu putih lalu ditinggal di UKS sendirian; anafilaksis)",
+      "thread_platform_id": "18113924507349841",
+      "thread_views_at_conversion": 2789,
+      "ig_scheduled_at": "2026-12-19T06:47:00+07:00",
+      "ig_post_id": "dddbbcb6-0e5f-4538-8275-fc152dd7a51e",
+      "fb_post_id": "bd1d7428-bf24-40e5-9fa5-e35e32628334",
+      "folder": "2026-12-19-alergi-kacang",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "Sabtu, SOFT_SELLING True (sudut: materi sistem imun/P3K + soal HOTS); pola pemenang paling dekat sekolah (kantin, guru piket, UKS) ditaruh di pagi meski views Threads kecil; thread balita/bayi 40-80 rb dan PENGUMUMAN ular (topik sudah 18 Nov) dilewati; maskot baru antibodi Y ungu; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-19",
+      "track": "A2",
+      "thread_title": "Toksin Difteri / Si Racun dari Selaput Abu-Abu (radang tenggorokan anak dengan selaput putih keabuan dan leher bengkak bukan amandel biasa atau \"panas dalam\"; jangan dikerok, dikorek, atau cuma diberi kecap dan jeruk nipis; difteri)",
+      "thread_platform_id": "17928123894445630",
+      "thread_views_at_conversion": 4065,
+      "ig_scheduled_at": "2026-12-19T15:47:00+07:00",
+      "ig_post_id": "36d3131f-b0c4-4c1d-a6b9-ec9cafe3ea5a",
+      "fb_post_id": "6d74d3b0-2ca4-4c74-a0b6-77e04946f92d",
+      "folder": "2026-12-19-difteri",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "label \"panas dalam\" + larangan kerok + langkah guru (pisahkan dengan sopan, BIAS, arahan puskesmas); maskot baru gumpalan abu-abu; tanpa promosi; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-19",
+      "track": "B",
+      "topic": "Akhir semester: guru juga boleh menutup buku nilai dengan lega (judul: Tutup buku nilainya dengan lega.)",
+      "ig_scheduled_at": "2026-12-19T20:13:00+07:00",
+      "ig_post_id": "0412331c-3785-46f5-a0c9-2513f4027507",
+      "fb_post_id": "6695ff7b-751a-4477-9782-d9cc0505de79",
+      "folder": "2026-12-19-buku-nilai-lega",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "slide 5 halaman kuning; CTA buku ke postingan tersemat (FB: Instagram @ipadevpro); dijadwalkan lewat Tebar"
     }
   ]
 }

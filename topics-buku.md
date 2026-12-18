@@ -26,4 +26,7 @@ Tandai [x] setelah dipakai, beserta tanggal.
 - [x] (2026-12-10) Guru baru di tahun pertama: tidak apa-apa belum tahu semuanya (judul: Kamu belum tahu semuanya.)
 - [x] (2026-12-15) Murid yang tidak pernah mengangkat tangan tapi selalu memperhatikan: diam juga cara belajar (judul: Ia tidak pernah angkat tangan.) Dibuat run 12 Des, baru tayang 15 Des
 - [x] (2026-12-17) Rapat orang tua: mungkin orang tua juga gugup bertemu guru (judul: Orang tua juga gugup.)
-- [ ] Akhir semester: guru juga boleh menutup buku nilai dengan lega
+- [x] (2026-12-19) Akhir semester: guru juga boleh menutup buku nilai dengan lega (judul: Tutup buku nilainya dengan lega.)
+- [ ] Hari pertama semester baru: murid yang datang dengan cerita libur yang tidak menyenangkan
+- [ ] Murid yang pindah sekolah di tengah tahun: siapa yang mengajaknya duduk bersama?
+- [ ] Guru yang tidak sempat membalas semua pesan orang tua: batas juga bentuk peduli
