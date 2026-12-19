@@ -1309,6 +1309,46 @@
       "soft_selling": false,
       "design": "v2",
       "note": "slide 5 halaman kuning; CTA buku ke postingan tersemat (FB: Instagram @ipadevpro); dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "A",
+      "thread_title": "Mycobacterium tuberculosis / Si Tamu Pelan yang Betah (anak yang batuk lebih dari dua minggu, berat badannya tidak naik, dan berkeringat malam bukan sekadar \"kurus bawaan\"; jangan cuma diberi vitamin penambah nafsu makan; TBC anak)",
+      "thread_platform_id": "18199613992401291",
+      "thread_views_at_conversion": 14436,
+      "ig_scheduled_at": "2026-12-20T06:47:00+07:00",
+      "ig_post_id": "b5eded1e-2ec8-480d-bbf7-3cd64d3b1cd6",
+      "fb_post_id": "03fa4582-e77f-441a-b0dc-351c65742ed0",
+      "folder": "2026-12-20-tbc-anak",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "Minggu, SOFT_SELLING False; thread segar (terbit 19 Des, 6,7x) dengan pola pemenang (label \"kurus bawaan\" + larangan cara rumahan + langkah guru: ventilasi, jangan dijauhi); maskot baru bakteri batang merah muda membawa koper; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "A2",
+      "thread_title": "Otot Jantung / Si Pemompa yang Tidak Pernah Libur (anak yang dadanya berdebar, sesak, dan cepat lelah beberapa hari setelah flu bukan sedang masuk angin atau kecapekan; jangan dikerok lalu disuruh tetap ikut latihan; miokarditis)",
+      "thread_platform_id": "18117544850247879",
+      "thread_views_at_conversion": 2769,
+      "ig_scheduled_at": "2026-12-20T15:47:00+07:00",
+      "ig_post_id": "b26426e5-c81d-4ea6-9b66-66eedfc264e6",
+      "fb_post_id": "62442cab-970e-410a-a13c-da9aca024f10",
+      "folder": "2026-12-20-miokarditis",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "pola Torsio/kelelahan panas (label masuk angin + kerok + situasi olahraga sekolah, guru PJOK); maskot baru jantung merah; tanpa promosi; dijadwalkan lewat Tebar"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "C",
+      "topic": "Membuat refleksi akhir pelajaran yang tidak dijawab \"seru, Bu\" (judul: Refleksinya cuma dijawab “seru, Bu”?)",
+      "ig_scheduled_at": "2026-12-20T20:13:00+07:00",
+      "ig_post_id": "3a328d7c-77b8-4cd3-b4a7-ba50e6bc1610",
+      "fb_post_id": "bc91a2c5-310f-4f8e-93f6-fc77eb359fdb",
+      "folder": "2026-12-20-tips-refleksi",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "hook kutipan ucapan murid; contoh IPA (fotosintesis) di trik 3; kartu DM RPP sudut menyusun modul ajar lebih cepat lalu menambah pertanyaan refleksi sendiri; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar"
     }
   ]
 }
