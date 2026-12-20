@@ -19,5 +19,5 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-12-16 Asesmen formatif 2 menit: 3 cara cek pemahaman tanpa kertas
 - [x] 2026-12-18 Menghafal nama murid baru dengan cepat
 - [x] 2026-12-20 Membuat refleksi akhir pelajaran yang tidak dijawab "seru, Bu"
-- [ ] Rubrik penilaian sederhana untuk proyek: 3 kolom yang cukup
+- [x] 2026-12-21 Rubrik penilaian sederhana untuk proyek: 3 kolom yang cukup
 - [ ] Komunikasi dengan orang tua lewat WhatsApp: 3 kebiasaan kecil yang mencegah salah paham
