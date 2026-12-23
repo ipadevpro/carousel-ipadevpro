@@ -28,5 +28,7 @@ Tandai [x] setelah dipakai, beserta tanggal.
 - [x] (2026-12-17) Rapat orang tua: mungkin orang tua juga gugup bertemu guru (judul: Orang tua juga gugup.)
 - [x] (2026-12-19) Akhir semester: guru juga boleh menutup buku nilai dengan lega (judul: Tutup buku nilainya dengan lega.)
 - [x] (2026-12-22) Hari pertama semester baru: murid yang datang dengan cerita libur yang tidak menyenangkan (judul: Tidak semua libur menyenangkan.)
-- [ ] Murid yang pindah sekolah di tengah tahun: siapa yang mengajaknya duduk bersama?
+- [x] (2026-12-24) Murid yang pindah sekolah di tengah tahun: siapa yang mengajaknya duduk bersama? (judul: Ia datang saat semua sudah punya teman.)
 - [ ] Guru yang tidak sempat membalas semua pesan orang tua: batas juga bentuk peduli
+- [ ] Murid yang selalu meminjam alat tulis: mungkin ia malu bilang tidak punya
+- [ ] Murid yang pulang paling akhir dari kelas: mungkin rumah bukan tempat yang ia tunggu
