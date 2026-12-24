@@ -21,7 +21,7 @@ Aturan: trik praktis yang bisa dicoba besok; tanpa angka/penelitian karangan; ta
 - [x] 2026-12-20 Membuat refleksi akhir pelajaran yang tidak dijawab "seru, Bu"
 - [x] 2026-12-21 Rubrik penilaian sederhana untuk proyek: 3 kolom yang cukup
 - [x] 2026-12-23 Komunikasi dengan orang tua lewat WhatsApp: 3 kebiasaan kecil yang mencegah salah paham
-- [ ] Menyiapkan minggu pertama semester genap: 3 hal yang dicek di modul ajar sebelum masuk kelas
+- [x] 2026-12-25 Menyiapkan minggu pertama semester genap: 3 hal yang dicek di modul ajar sebelum masuk kelas
 - [ ] LKPD satu halaman: cara memangkas lembar kerja supaya murid fokus pada satu pertanyaan inti
 - [ ] Murid yang selalu selesai duluan: tugas lanjutan yang bukan sekadar "tambah soal"
 - [ ] Mengubah soal pilihan ganda biasa menjadi soal HOTS dengan menambahkan konteks dan data
