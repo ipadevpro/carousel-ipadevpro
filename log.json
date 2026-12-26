@@ -1591,6 +1591,51 @@
       "soft_selling": false,
       "design": "v2",
       "note": "slide 5 halaman kuning \"Kamu juga perlu pulang.\"; CTA buku ke postingan tersemat; FB ke Instagram @ipadevpro; dijadwalkan lewat Tebar; caption diringkas, 5 hashtag, satu ajakan (v3)"
+    },
+    {
+      "date": "2026-12-27",
+      "track": "A",
+      "thread_title": "Arteri Meningea Media / Si Pipa di Balik Pelipis (anak yang terbentur kepala, sempat segar dan bermain lagi, lalu beberapa jam kemudian muntah dan terus mengantuk bukan \"capek habis nangis\"; jangan cuma diurut minyak tawon lalu ditidurkan sampai pagi; hematoma epidural)",
+      "thread_platform_id": "18434181769153864",
+      "thread_views_at_conversion": 6483,
+      "ig_scheduled_at": "2026-12-27T06:47:00+07:00",
+      "ig_post_id": "4cb2cabc-6c2d-42e0-8e54-d75c9195adaa",
+      "fb_post_id": "8737c137-7174-4961-b3ab-1a22d75b8621",
+      "folder": "2026-12-27-benturan-kepala",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "Minggu, SOFT_SELLING False; kejadian mendadak (aturan v3 nomor 1); thread terbit 26 Des, 4,6x; maskot baru pipa pembuluh merah dengan retak dan setetes darah; botol minyak urut dan bantal dicoret; dijadwalkan lewat Tebar",
+      "cover": "v3",
+      "hook": "Anak terbentur kepala, lalu muntah? Jangan ditidurkan sampai pagi."
+    },
+    {
+      "date": "2026-12-27",
+      "track": "A2",
+      "thread_title": "Otot Trapezius / Si Selendang Penahan Kepala (murid yang lehernya kaku dan pundaknya pegal setelah liburan panjang bukan karena \"salah bantal\" atau \"kemasukan angin\"; jangan dikerok sampai merah hitam dan jangan diplintir sampai berbunyi krek; nyeri leher nonspesifik/text neck)",
+      "thread_platform_id": "17951807886366015",
+      "thread_views_at_conversion": 4987,
+      "ig_scheduled_at": "2026-12-27T15:47:00+07:00",
+      "ig_post_id": "02cfb8b5-e2fc-42b6-8aec-c556ff381ace",
+      "fb_post_id": "c3ca242a-a08b-478a-a588-7724af7d4e23",
+      "folder": "2026-12-27-leher-kaku-libur",
+      "soft_selling": false,
+      "design": "v2",
+      "note": "tanpa promosi (P.S. RPP di thread tidak dipakai); situasi akhir libur menjelang sekolah; thread terbit 26 Des, 3,5x; maskot baru otot layang-layang merah salem; koin kerok dan ledakan KREK dicoret; dijadwalkan lewat Tebar",
+      "cover": "v3",
+      "hook": "Leher kaku setelah libur panjang? Jangan diplintir sampai bunyi krek."
+    },
+    {
+      "date": "2026-12-27",
+      "track": "C",
+      "topic": "LKPD satu halaman: cara memangkas lembar kerja supaya murid fokus pada satu pertanyaan inti (judul: LKPD-nya tebal. Murid fokus di mana?)",
+      "ig_scheduled_at": "2026-12-27T20:13:00+07:00",
+      "ig_post_id": "ff2b2c58-3dca-433f-917f-f37f2b64f9d2",
+      "fb_post_id": "4ce78e1b-f72e-414b-a5c8-7fef2570bcd9",
+      "folder": "2026-12-27-tips-lkpd-satu-halaman",
+      "soft_selling": true,
+      "design": "v2",
+      "note": "hook pertanyaan; kartu DM RPP sudut draf LKPD; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar; caption v3 (satu ajakan DM, 5 hashtag)",
+      "hook": "LKPD-nya tebal. Murid fokus di mana?"
     }
   ]
 }
