@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.part.mp4
+reels/src/**/*.mp4
+reels/src/**/*.jpg
+reels/src/**/vo.mp3
