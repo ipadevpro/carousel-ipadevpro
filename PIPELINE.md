@@ -6,6 +6,17 @@
 - Repo ini publik. URL gambar untuk Tebar (media_urls): https://raw.githubusercontent.com/ipadevpro/carousel-ipadevpro/main/<folder>/slideN.jpg
 - Zona waktu: Asia/Jakarta. Font Inter terpasang lokal (Google Fonts diblokir). Playwright sudah terpasang.
 
+## Aturan jangkauan v3 (berlaku sejak 26 Des 2026; MENGALAHKAN aturan lama di file ini bila bertentangan)
+Skill terpasang di .claude/skills/. Baca .claude/skills/ig-ipadevpro/SKILL.md, ig-carousel/SKILL.md, dan ig-caption/SKILL.md dengan Read sebelum menulis. Devi meminta ini karena views menurun.
+1. PILIH TOPIK, bukan sekadar views thread tertinggi. Topik A/A2 harus lolos: (a) orang tua atau guru langsung mengenali situasinya dari satu kalimat, (b) ada satu tindakan keliru yang umum dilakukan, (c) orang ingin mengirimnya ke grup orang tua. Penyakit langka yang baru dikenali setelah membaca gejala panjang dilewati, walau views thread lebih besar. Minimal satu dari A/A2 per hari berupa kejadian mendadak di rumah/sekolah (tertelan, terjepit, tersengat, tumpah, muntah, mimisan, terkilir).
+2. COVER A/A2: pakai cover() di gen_faring.py. Bentuk "situasi? Jangan X.", total maks 12 kata. Contoh: "Termometer raksa pecah di lantai? Jangan disapu." Tanpa daftar gejala; rincian pindah ke slide 2. Bila larangan pada situasi itu tidak benar secara medis, ganti topik, jangan dipaksakan.
+3. ISI: satu gagasan per slide, target maks 25 kata per blok teks. Syarat keselamatan, dosis, dan tanda bahaya TIDAK boleh dipotong demi ringkas. Slide 2 harus tetap dipahami bila muncul tanpa slide 1.
+4. SATU AJAKAN UTAMA. A/A2: "Kirim ke grup orang tua di kelasmu." (follow hanya baris kecil). A dengan soft selling: komentar RPP, di caption tanpa ajakan lain selain kirim. B: kirim ke satu guru. C: DM RPP.
+5. CAPTION: baris pertama maks 125 karakter dan berupa hook; panjang target maks 1.200 karakter; hashtag maks 5 yang spesifik (batas Instagram). Frasa yang dicari orang ditulis di kalimat biasa.
+6. Wajib lolos sebelum dijadwalkan: python3 .claude/skills/ig-ipadevpro/cek_ig.py --hook "..." --caption <folder>/src/caption-ig.txt (caption FB: --platform fb). Simpan caption-ig.txt dan caption-fb.txt di src/.
+7. EKSPERIMEN cover v3 (26 Des 2026 sampai 8 Jan 2027). Catat di log.json: "cover": "v3" dan "hook": teks slide 1. Pembanding: A/A2 15-24 Des, median 1,2x views biasa dan 32 follows dari 20 post. Setelah 8 Jan, tulis putusan menang/kalah/belum jelas di results.md dari angka yang sudah matang 48 jam. Jangan mengubah jam tayang selama eksperimen supaya penyebabnya jelas. Ingat libur sekolah ikut menekan views.
+8. Setiap Senin, ikuti juga ig-audit untuk ringkasan mingguan.
+
 ## Jadwal tayang (Tebar create_post dengan scheduled_at ISO +07:00) · berlaku sejak 15 Nov 2026
 - Jalur A (pagi): 06:47 WIB, thread personifikasi dengan views tertinggi yang belum dipakai.
 - Jalur A2 (sore): 15:47 WIB, thread personifikasi terbaik berikutnya (format A, template sama).
@@ -17,7 +28,7 @@ Sebelum membuat post, cek log.json: kalau tanggal+jalur (A, A2, B, C) sudah ada,
 - Sumber: Tebar get_post_performance akun Threads fec1d1ef-eb77-41b4-9b22-76782bfc615b (days 14-30, views dan "kali lipat views biasa"), lalu Tebar get_post (platform post id + account_id) untuk isi thread penuh. Pilih format personifikasi (organ/penyakit/benda bercerita, "JANGAN ... DAN JANGAN ...", suara orang pertama) dengan views tertinggi yang belum ada di log.json.
 - Gaya: sistem desain v2 (lihat bagian "Sistem desain v2"). Salin template/faring/gen_faring.py ke <folder>/src/, ganti isi daftar A (contoh lengkap: Leptin) dan maskot/ilustrasi bila tokohnya lain (flat 3 nada, outline tinta 7px, bayangan datar #BCCADA). Nama seri tetap "Seri Jangan Dulu" (bar atas). Kartu CTA slide 6 sudah memuat ajakan follow. Set SOFT_SELLING = True hanya untuk jalur A pagi pada Selasa/Kamis/Sabtu (RPP_LINE otomatis masuk ke kartu CTA slide 6).
 - Render: python3 gen_faring.py <outdir> lalu node template/render_html.js <outdir> <outdir>
-- 6 slide: hook larangan + ilustrasi dicoret + "Geser untuk tahu kenapa" / tokoh memperkenalkan diri + "kamu mengira... sering kali..." / kenapa keliru / yang benar (3 langkah) / tanda bahaya atau aturan kunci kedua / penutup suara tokoh + ajakan simpan dan kirim + catatan kaki fiksi untuk topik kesehatan.
+- 6 slide: cover v3 (tanya + Jangan) + ilustrasi dicoret + "Geser untuk tahu kenapa" / tokoh memperkenalkan diri + "kamu mengira... sering kali..." / kenapa keliru / yang benar (3 langkah) / tanda bahaya atau aturan kunci kedua / penutup suara tokoh + ajakan kirim ke grup orang tua + catatan kaki fiksi untuk topik kesehatan.
 - Hanya klaim yang ada di thread. Tidak menambah saran medis baru.
 
 ## Jalur B: renungan suara langsung, relevan dengan buku "Kelas Ini Tidak Pernah Selesai"
@@ -26,18 +37,18 @@ Sebelum membuat post, cek log.json: kalau tanggal+jalur (A, A2, B, C) sudah ada,
 - Gaya: sistem desain v2. Salin template/buku/gen_buku.py (contoh lengkap "Rapor tidak mencatat semuanya"), ganti isi daftar S, jalankan: python3 gen_buku.py <outdir> lalu node template/render_html.js <outdir> <outdir>.
 - Slide 5 (puncak emosi) WAJIB halaman kuning penuh: page(5, ..., band=True), tanpa stabilo di halaman itu.
 - Alur 6 slide: (1) hook menunjuk pembaca langsung + 1-2 kalimat konteks + "Geser pelan-pelan" / (2) konteks pendek lalu kalimat kunci kapital + penekanan stabilo / (3) edukasi: judul + 2 poin berlabel bata + kalimat penutup / (4) tiga hal kecil yang bisa dicoba / (5) puncak emosi, halaman kuning: satu kalimat display besar + kutipan tebal (tanpa garis merah) / (6) ajakan besok pagi + kalimat penutup menyentuh + kotak CTA "Simpan, lalu kirim ke satu guru yang kamu kenal." dan "Kisah murid ... kutulis di buku Kelas Ini Tidak Pernah Selesai. Info bukunya ada di postingan tersemat di profil." + catatan kaki "Tulisan ini renungan, bukan kisah satu murid tertentu."
-- Caption: renungan singkat 3-5 kalimat, tiga hal kecil, ajakan simpan dan kirim, satu kalimat soft selling buku + "info buku di postingan tersemat di profil" (JANGAN tulis "link di bio": link bio sekarang mengarah ke rpp.aiforteacher.id), 10 hashtag (#guru #guruindonesia #pendidikan #refleksiguru #muridku #kelasinitidakpernahselesai #bukuguru #gurupenggerak #parenting #ipadevpro).
+- Caption: renungan singkat 3-5 kalimat, tiga hal kecil, ajakan simpan dan kirim, satu kalimat soft selling buku + "info buku di postingan tersemat di profil" (JANGAN tulis "link di bio": link bio sekarang mengarah ke rpp.aiforteacher.id), maks 5 hashtag (mis. #guruindonesia #refleksiguru #walikelas #bukuguru #kelasinitidakpernahselesai).
 
 ## Jalur C: tips & trik guru (Senin, Rabu, Jumat, Minggu 20:13)
 - Topik: ambil topik [ ] berikutnya dari topics-tips.md, tandai [x] + tanggal.
 - Gaya: template/tips/gen_tips.py (contoh lengkap "Murid diam bukan berarti paham"), seri "Trik Kelas". Struktur: hook + janji jumlah trik / tiga slide trik (nomor besar, nama trik, caranya, kartu contoh) / kesalahan yang sering terlewat atau trik bonus / CTA: simpan + coba besok + follow + kartu "DM saya kata RPP".
 - Otomatisasi Tebar "DM kata kunci" mengirim link rpp.aiforteacher.id ke yang DM kata RPP, LKPD, atau MODUL (khusus follower; yang belum follow diminta follow dulu). Jangan menyebut kata kunci lain di slide.
-- Caption: 2-3 kalimat pengantar, tiga trik dalam satu baris masing-masing, ajakan simpan dan kirim ke rekan guru, "DM saya kata RPP untuk link preview gratis generator RPP, LKPD & soal HOTS", 10 hashtag (#guru #guruindonesia #tipsguru #triksmengajar #modulajar #rpp #lkpd #kurikulummerdeka #pendidikan #ipadevpro).
+- Caption: 2-3 kalimat pengantar, tiga trik dalam satu baris masing-masing, ajakan simpan dan kirim ke rekan guru, "DM saya kata RPP untuk link preview gratis generator RPP, LKPD & soal HOTS", maks 5 hashtag (mis. #tipsguru #modulajar #lkpd #kurikulummerdeka #guruindonesia).
 - Isi: praktis, bisa dicoba besok, tanpa angka/penelitian karangan, tanpa anekdot murid rekaan.
 
 ## Kirim ulang ke Facebook Page "Padevi" (sejak 15 Nov 2026)
 - Setiap carousel yang dijadwalkan ke Instagram lewat Tebar juga dijadwalkan ke Facebook Page lewat Tebar create_post: account_ids ["574ee662-feb7-452e-a2b5-c12c998002e3"], media_urls = 6 URL raw.githubusercontent.com yang sama (urut slide1..6), media_alt_texts sama, scheduled_at = jam tayang IG (+07:00, harus di masa depan).
-- Teks: caption IG, tapi di Facebook link bisa diklik, jadi ganti ajakan "komentar/DM RPP" dan "link di bio" dengan link penuh https://rpp.aiforteacher.id/?utm_source=facebook&utm_medium=post (hanya di carousel yang memang memuat soft selling). Hashtag cukup 3-5. Jalur B: "info buku di postingan tersemat" diganti "info buku di Instagram @ipadevpro".
+- Teks: caption IG, tapi di Facebook link bisa diklik, jadi ganti ajakan "komentar/DM RPP" dan "link di bio" dengan link penuh https://rpp.aiforteacher.id/?utm_source=facebook&utm_medium=post (hanya di carousel yang memang memuat soft selling). Hashtag 3-5. Jalur B: "info buku di postingan tersemat" diganti "info buku di Instagram @ipadevpro".
 - Bila Tebar gagal untuk Facebook, jangan mengulang berkali-kali dan jangan menghentikan tugas: catat di results.md. Catat id post Tebar di log.json (field fb_post_id).
 
 ## Putaran umpan balik harian (Tebar)
@@ -71,7 +82,7 @@ Prinsip: dunia "buku tulis guru" dipertahankan (kertas bergaris, garis margin ba
 2. Kerjakan jalur A, A2, lalu jalur malam (B atau C) (lewati yang sudah ada di log untuk tanggal hari ini).
 3. Simpan tiap carousel di folder YYYY-MM-DD-slug/ (JPG + src/), commit, push ke main.
 4. Tunggu sekitar 3 menit, cek tiap URL raw (curl -I harus 200).
-5. Cek Tebar list_posts status "scheduled" supaya tidak ada post Instagram @ipadevpro lain di jam yang sama. Lalu Tebar create_post: account_ids ["af1f1f5a-80e0-4117-8e1d-bb5d0c4572c7"], media_urls = 6 URL raw (urut slide1..6), media_alt_texts untuk keenam gambar, scheduled_at sesuai jadwal (ISO +07:00), text = caption + 10 hashtag. Jika jam tayang sudah lewat, pakai 2 jam dari sekarang (tanpa bertabrakan). Setelah itu jadwalkan versi Facebook Page (lihat bagian di atas) dan cek satu post dengan get_post: status "scheduled", 6 media tidak "missing".
+5. Cek Tebar list_posts status "scheduled" supaya tidak ada post Instagram @ipadevpro lain di jam yang sama. Lalu Tebar create_post: account_ids ["af1f1f5a-80e0-4117-8e1d-bb5d0c4572c7"], media_urls = 6 URL raw (urut slide1..6), media_alt_texts untuk keenam gambar, scheduled_at sesuai jadwal (ISO +07:00), text = caption + maks 5 hashtag. Jika jam tayang sudah lewat, pakai 2 jam dari sekarang (tanpa bertabrakan). Setelah itu jadwalkan versi Facebook Page (lihat bagian di atas) dan cek satu post dengan get_post: status "scheduled", 6 media tidak "missing".
 6. Perbarui log.json (tanggal, track, ig_post_id Tebar, fb_post_id Tebar, folder, soft_selling, design "v2") dan topics-buku.md / topics-tips.md.
 7. results.md: untuk post Instagram yang sudah tayang >= 24 jam, ambil metrik dari Tebar get_post_performance akun IG (views, reach, saves, shares, follows, kali lipat views biasa) dan, untuk jalur A/A2, views thread sumber; isi barisnya.
 8. followers.md: satu baris harian dari Tebar get_account_insights (followers IG, perubahan, views 7 hari, follows dari post kemarin, ketukan link bio, klik link otomatisasi, followers FB Page).

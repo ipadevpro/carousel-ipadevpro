@@ -1576,7 +1576,9 @@
       "folder": "2026-12-26-muntah-nasi-kotak",
       "soft_selling": false,
       "design": "v2",
-      "note": "tanpa promosi; langkah guru konkret (catat murid yang muntah, simpan sisa makanan, lapor puskesmas); thread terbit 23 Des, 1,0x; maskot baru tetes racun hijau zaitun dengan lidah api; koin kerok dan gelas besar teh dicoret; dijadwalkan lewat Tebar"
+      "note": "tanpa promosi; langkah guru konkret (catat murid yang muntah, simpan sisa makanan, lapor puskesmas); thread terbit 23 Des, 1,0x; maskot baru tetes racun hijau zaitun dengan lidah api; koin kerok dan gelas besar teh dicoret; dijadwalkan lewat Tebar; cover dan caption diperbarui ke aturan v3 sebelum tayang atas permintaan Devi",
+      "cover": "v3",
+      "hook": "Muntah setelah makan nasi kotak? Jangan dikerok."
     },
     {
       "date": "2026-12-26",
@@ -1588,7 +1590,7 @@
       "folder": "2026-12-26-buku-batas-pesan",
       "soft_selling": false,
       "design": "v2",
-      "note": "slide 5 halaman kuning \"Kamu juga perlu pulang.\"; CTA buku ke postingan tersemat; FB ke Instagram @ipadevpro; dijadwalkan lewat Tebar"
+      "note": "slide 5 halaman kuning \"Kamu juga perlu pulang.\"; CTA buku ke postingan tersemat; FB ke Instagram @ipadevpro; dijadwalkan lewat Tebar; caption diringkas, 5 hashtag, satu ajakan (v3)"
     }
   ]
 }

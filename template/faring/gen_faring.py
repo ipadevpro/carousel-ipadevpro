@@ -4,7 +4,7 @@ Pakai: salin file ini ke <folder>/src/, ganti isi daftar A (6 slide) dan maskot/
   node template/render_html.js <outdir> <outdir>   -> slide1..6.jpg (1080x1350)
 Aturan sistem ada di PIPELINE.md bagian "Sistem desain v2".
 Contoh lengkap: Leptin (2026-11-14). Maskot: flat 3 nada, outline tinta 7px, bayangan datar #BCCADA.
-SOFT SELLING RPP (Senin/Rabu/Jumat): taruh RPP_LINE di bawah kartu CTA slide 6 (lihat contoh di bawah, tinggal aktifkan).
+SOFT SELLING RPP (Selasa/Kamis/Sabtu): taruh RPP_LINE di bawah kartu CTA slide 6 (lihat contoh di bawah, tinggal aktifkan).
 """
 import os, sys
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
@@ -102,17 +102,22 @@ def page(n, inner, foot="", band=False, bottom=150):
 SERI = 'Seri Jangan Dulu'   # nama seri tetap untuk semua carousel jalur A
 hl = lambda t: f'<span class="hl">{t}</span>'
 SWIPE_A = '<div class="foot">Geser untuk tahu kenapa →</div>'
-SOFT_SELLING = False   # True pada hari Senin, Rabu, Jumat (WIB, tanggal tayang)
+
+def cover(tanya, larangan, art):
+    """Slide 1 v3: tanya + Jangan, total maks 12 kata, terbaca saat kecil di grid."""
+    art = art.replace('viewBox="0 0 790 350"', 'viewBox="135 30 515 320"')   # potong ruang kosong samping
+    return page(1, f'''
+<div class="title" style="font-size:104px;line-height:1.02">{tanya}</div>
+<div class="g40"></div>
+<div class="title red" style="font-size:76px">{larangan}</div>
+<div class="grow"></div>
+<div style="display:flex;justify-content:center">{art}</div>''', SWIPE_A)
+SOFT_SELLING = False   # True pada hari Selasa, Kamis, Sabtu (WIB, tanggal tayang)
 RPP_LINE = '<div class="g16"></div><div class="rpp">Guru yang waktunya habis di administrasi: <b>komentar RPP</b>, saya kirim link preview gratis lewat DM.</div>' if SOFT_SELLING else ''
 
 # ===== CONTOH LENGKAP: Leptin (ganti isinya, pertahankan strukturnya) =====
 A = []
-A.append(page(1, f'''
-<div class="title" style="font-size:72px">Remaja putri yang {hl("haid lebih cepat")} dari ibunya dulu bukan karena ayam “suntikan hormon”.</div>
-<div class="g40"></div>
-<div class="lead red" style="font-weight:700">Ayamnya tidak disuntik, dan tidak perlu dilarang.</div>
-<div class="grow"></div>
-<div style="display:flex;justify-content:center">{ban_pair(760,337)}</div>''', SWIPE_A))
+A.append(cover(f'Ayam bikin haid {hl("lebih cepat?")}', 'Jangan dilarang dulu.', ban_pair(740,460)))
 A.append(page(2, f'''
 <div class="label">Namaku Leptin. Julukanku Si Pelapor Cadangan.</div>
 <div class="g24"></div>
@@ -152,7 +157,7 @@ A.append(page(5, f'''
 <div class="grow"></div>
 <div class="row">{mascot(200, e_worried())}<div class="bubble">Dia butuh<br>penjelasan.</div></div>'''))
 S6 = 'style="font-size:36px"' if SOFT_SELLING else ''
-T6 = 'style="font-size:54px"' if SOFT_SELLING else ''
+T6 = 'style="font-size:54px"' if SOFT_SELLING else 'style="font-size:58px"'
 A.append(page(6, f'''
 <div class="lead" {S6}>Aku bukan dari suntikan. Aku dari tubuh anakmu sendiri. Aku hanya melapor bahwa tubuhnya sudah punya cukup bekal untuk tumbuh dewasa.</div>
 <div class="g56"></div>
@@ -160,7 +165,7 @@ A.append(page(6, f'''
 <div class="g24"></div>
 <div class="lead red" style="font-weight:700">Salam, Leptin.</div>
 <div class="grow"></div>
-<div class="row" style="gap:20px"><div class="card" style="flex:1"><div class="lead" style="font-weight:800;font-size:40px;line-height:1.2">Simpan, kirim, lalu follow untuk mitos berikutnya.</div>{RPP_LINE}</div>{mascot(170, e_happy())}</div>''',
+<div class="row" style="gap:20px"><div class="card" style="flex:1"><div class="lead" style="font-weight:800;font-size:40px;line-height:1.2">Kirim ke grup orang tua di kelasmu.</div><div class="g8"></div><div class="small" style="font-size:28px">Follow @ipadevpro untuk seri berikutnya.</div>{RPP_LINE}</div>{mascot(170, e_happy())}</div>''',
 '<div class="note">Ceritanya fiksi. Yang didukung bukti: leptin berperan sebagai sinyal izin pubertas; IMT lebih tinggi dikaitkan dengan pubertas lebih awal; ayam pedaging tumbuh cepat karena genetik dan pakan. Keterbatasan: penyebabnya banyak faktor, dan peran zat pengganggu hormon dari lingkungan belum jelas.</div>', bottom=250))
 
 

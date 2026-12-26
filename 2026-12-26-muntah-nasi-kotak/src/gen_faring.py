@@ -102,6 +102,16 @@ def page(n, inner, foot="", band=False, bottom=150):
 SERI = 'Seri Jangan Dulu'   # nama seri tetap untuk semua carousel jalur A
 hl = lambda t: f'<span class="hl">{t}</span>'
 SWIPE_A = '<div class="foot">Geser untuk tahu kenapa →</div>'
+
+def cover(tanya, larangan, art):
+    """Slide 1 v3: tanya + Jangan, total maks 12 kata, terbaca saat kecil di grid."""
+    art = art.replace('viewBox="0 0 790 350"', 'viewBox="135 30 515 320"')   # potong ruang kosong samping
+    return page(1, f'''
+<div class="title" style="font-size:104px;line-height:1.02">{tanya}</div>
+<div class="g40"></div>
+<div class="title red" style="font-size:76px">{larangan}</div>
+<div class="grow"></div>
+<div style="display:flex;justify-content:center">{art}</div>''', SWIPE_A)
 SOFT_SELLING = False   # True pada hari Senin, Rabu, Jumat (WIB, tanggal tayang)
 RPP_LINE = '<div class="g16"></div><div class="rpp">Guru yang waktunya habis di administrasi: <b>komentar RPP</b>, saya kirim link preview gratis lewat DM.</div>' if SOFT_SELLING else ''
 
@@ -119,7 +129,7 @@ def body(eyes):
 <path d="M 84 206 C 86 176 104 150 126 132" fill="none" stroke="#DCE79E" stroke-width="12" stroke-linecap="round"/>
 <g stroke="#1B1B1F" stroke-width="6" stroke-linejoin="round">
 <path d="M 222 250 C 204 236 208 214 222 200 C 224 214 234 214 236 204 C 252 222 248 246 222 250 Z" fill="#F2B73D"/></g>
-<g transform="translate(-108 4)">{eyes}</g></g>'''
+<g transform="translate(-108 -28)">{eyes}</g></g>'''
 
 def mascot(size, eyes, shadow="#BCCADA"):
     return f'''<svg width="{size}" height="{size}" viewBox="0 0 300 300" role="img" aria-label="Enterotoksin Stafilokokus">
@@ -144,12 +154,7 @@ def ban_pair(w=790, h=350, shadow="#BCCADA"):
 <g transform="translate(130 0)">{koin}</g><g transform="translate(400 0)">{gelas}</g>{ban(260,190,110)}{ban(525,190,110)}</svg>'''
 
 A = []
-A.append(page(1, f'''
-<div class="title">Anak yang {hl("muntah berkali-kali")} dua jam setelah makan nasi kotak hajatan bukan “masuk angin” karena kecapekan di acara.</div>
-<div class="g40"></div>
-<div class="lead red" style="font-weight:700">Jangan dikerok, jangan diberi obat diare orang dewasa, dan jangan dipaksa minum segelas penuh sekaligus.</div>
-<div class="grow"></div>
-<div style="display:flex;justify-content:center">{ban_pair(660,292)}</div>''', SWIPE_A))
+A.append(cover(f'Muntah setelah makan {hl("nasi kotak?")}', 'Jangan dikerok.', ban_pair(740,460)))
 A.append(page(2, f'''
 <div class="label">Namaku Enterotoksin Stafilokokus.<br>Julukanku Si Tahan Panas.</div>
 <div class="g24"></div>
@@ -157,13 +162,13 @@ A.append(page(2, f'''
 <div class="g24"></div>
 <div class="title">{hl("Ini aku, dari nasi kotak.")}</div>
 <div class="g40"></div>
-<div class="text">Aku racun buatan bakteri <i>Staphylococcus aureus</i> yang berpindah dari tangan ke makanan, lalu menumpuk saat nasi dan lauk dibiarkan hangat berjam-jam. Bakterinya bisa mati saat dipanaskan ulang. Aku tidak.</div>
+<div class="text">Aku racun buatan bakteri. Dari tangan aku pindah ke makanan, lalu menumpuk saat nasi dibiarkan hangat berjam-jam. Dipanaskan ulang, bakterinya bisa mati. Aku tidak.</div>
 <div class="grow"></div>
 <div class="row">{mascot(240, e_worried())}<div class="small" style="max-width:440px">Aku bekerja cepat, biasanya 30 menit sampai 8 jam setelah makan.</div></div>'''))
 A.append(page(3, f'''
-<div class="display" style="font-size:84px">Kenapa segelas penuh {hl("keliru?")}</div>
+<div class="display" style="font-size:84px">Jangan langsung {hl("segelas penuh.")}</div>
 <div class="g40"></div>
-<div class="item"><div class="label">Lambung sedang memuntahkan isinya</div><div class="text">Segelas besar yang diminum sekaligus hanya akan ikut keluar lagi. Seperti ember bocor yang diisi gayung besar: airnya tumpah semua.</div></div>
+<div class="item"><div class="label">Lambung sedang memuntahkan isinya</div><div class="text">Minum banyak sekaligus hanya akan ikut keluar lagi, seperti ember bocor diisi gayung besar.</div></div>
 <div class="g32"></div><div class="rule"></div><div class="g32"></div>
 <div class="item"><div class="label">Ini bukan angin</div><div class="text">Kerokan tidak mengeluarkanku. Obat diare orang dewasa dari laci juga bukan jawabannya.</div></div>
 <div class="grow" style="min-height:40px"></div>
@@ -189,7 +194,7 @@ A.append(page(5, f'''
 <div class="grow"></div>
 <div class="row">{mascot(180, e_worried())}<div class="bubble">Tetes demi tetes,<br>bukan segelas.</div></div>'''))
 S6 = 'style="font-size:36px"' if SOFT_SELLING else ''
-T6 = 'style="font-size:54px"' if SOFT_SELLING else ''
+T6 = 'style="font-size:54px"' if SOFT_SELLING else 'style="font-size:58px"'
 A.append(page(6, f'''
 <div class="lead" {S6}>Aku tidak bisa dikerok keluar, dan aku tidak takut panas.</div>
 <div class="g56"></div>
@@ -197,7 +202,7 @@ A.append(page(6, f'''
 <div class="g24"></div>
 <div class="lead red" style="font-weight:700">Salam, Si Tahan Panas.</div>
 <div class="grow"></div>
-<div class="row" style="gap:20px"><div class="card" style="flex:1"><div class="lead" style="font-weight:800;font-size:40px;line-height:1.2">Simpan, kirim, lalu follow untuk mitos berikutnya.</div>{RPP_LINE}</div>{mascot(170, e_happy())}</div>''',
+<div class="row" style="gap:20px"><div class="card" style="flex:1"><div class="lead" style="font-weight:800;font-size:40px;line-height:1.2">Kirim ke grup orang tua di kelasmu.</div><div class="g8"></div><div class="small" style="font-size:28px">Follow @ipadevpro untuk seri berikutnya.</div>{RPP_LINE}</div>{mascot(170, e_happy())}</div>''',
 '<div class="note">Ceritanya fiksi; racun tidak bisa bicara. Yang nyata: enterotoksin <i>Staphylococcus aureus</i> tahan panas dan menyebabkan muntah mendadak beberapa jam setelah makan. Keterbatasan: keracunan makanan bisa disebabkan banyak mikroba lain; penyebab pastinya hanya diketahui lewat pemeriksaan.</div>', bottom=272))
 
 
