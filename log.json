@@ -1636,6 +1636,51 @@
       "design": "v2",
       "note": "hook pertanyaan; kartu DM RPP sudut draf LKPD; FB memuat link utm_source=facebook; dijadwalkan lewat Tebar; caption v3 (satu ajakan DM, 5 hashtag)",
       "hook": "LKPD-nya tebal. Murid fokus di mana?"
+    },
+    {
+      "date": "2026-12-28",
+      "track": "A",
+      "thread_title": "Duri Bulu Babi / Si Jarum Hitam yang Rapuh (PENGUMUMAN: kaki anak yang tertusuk duri bulu babi di pantai jangan dikencingi, jangan dipukul-pukul pakai sandal, jangan dikorek dalam-dalam pakai jarum; bilas, cabut yang menonjol, rendam air hangat; cedera tusukan bulu babi)",
+      "thread_platform_id": "18066615764804903",
+      "thread_views_at_conversion": 3900,
+      "ig_scheduled_at": "2026-12-28T06:47:00+07:00",
+      "ig_post_id": "ebbb6821-5170-4777-98a2-316f3327c963",
+      "fb_post_id": "c0d51332-b2a5-450d-86de-dc8e7b49706b",
+      "folder": "2026-12-28-bulu-babi",
+      "soft_selling": false,
+      "design": "v2",
+      "cover": "v3",
+      "hook": "Kaki anak tertusuk bulu babi? Jangan dikencingi.",
+      "note": "kuota kejadian mendadak (tertusuk) v3; maskot baru bulu babi ungu; Senin jadi SOFT_SELLING False; FB tanpa link"
+    },
+    {
+      "date": "2026-12-28",
+      "track": "A2",
+      "thread_title": "Otot Tibialis Posterior / Si Penopang Lengkung yang Tersembunyi (murid yang tulang keringnya nyeri setelah tes lari di minggu pertama sekolah bukan kurang kalsium dan bukan manja; jangan disuruh lari terus, jangan diurut keras; shin splints/MTSS)",
+      "thread_platform_id": "18117670004145656",
+      "thread_views_at_conversion": 2409,
+      "ig_scheduled_at": "2026-12-28T15:47:00+07:00",
+      "ig_post_id": "cdc69295-89d2-4221-94ae-7afe73d3fdd0",
+      "fb_post_id": "4d79bcc9-39ea-4d9f-a5eb-3a97e280fea1",
+      "folder": "2026-12-28-tulang-kering-tes-lari",
+      "soft_selling": false,
+      "design": "v2",
+      "cover": "v3",
+      "hook": "Tulang kering nyeri setelah tes lari? Jangan disuruh lari terus.",
+      "note": "pola pemenang situasi PJOK yang dilihat guru (mirip nyeri samping saat lari 25 Des); P.S. RPP di thread tidak dipakai; maskot baru otot gelendong jingga"
+    },
+    {
+      "date": "2026-12-28",
+      "track": "C",
+      "topic": "Murid yang selalu selesai duluan: tugas lanjutan yang bukan sekadar tambah soal (judul: “Sudah selesai, Bu!” Lalu apa?)",
+      "ig_scheduled_at": "2026-12-28T20:13:00+07:00",
+      "ig_post_id": "580fbf9e-58a6-456a-807c-ef5225b0dc36",
+      "fb_post_id": "35f84f54-8460-47af-9e37-73c97e0e0b93",
+      "folder": "2026-12-28-tips-murid-selesai-duluan",
+      "soft_selling": true,
+      "design": "v2",
+      "hook": "“Sudah selesai, Bu!” Lalu apa?",
+      "note": "hook kutipan murid + tanya; kartu DM RPP sudut pengayaan/diferensiasi; FB memuat link utm_source=facebook"
     }
   ]
 }
