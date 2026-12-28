@@ -58,3 +58,6 @@ Cek akhir: buat lembar frame dari video.mp4 tiap 2 detik dan LIHAT. Benda dikena
 ## 5. Terbit
 Salin video.mp4 ke reels/8bit-<kode>.mp4, commit, push. Caption di src8/<kode>/caption-ig.txt, lolos cek_ig.py. Tidak ada narasi AI, jadi jangan menulis kalimat itu.
 Catat di reels/antrean-8bit.json.
+
+Bila alat Tebar tidak ada (cari dulu dengan ToolSearch "Tebar"): jangan membuat video baru dan jangan memakai Buffer. Laporkan di kalimat pertama bahwa konektor Tebar (dan repo ini) perlu ditambahkan Devi di halaman tugas terjadwal, lalu berhenti.
+Bila ada entri berstatus "siap" di antrean-8bit.json, jadwalkan itu dulu sebelum membuat yang baru.
