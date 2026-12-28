@@ -1,5 +1,11 @@
 # Pipeline harian: 3 carousel Instagram @ipadevpro (dijadwalkan lewat Tebar)
 
+## BERLAKU SEJAK 28 DES 2026: satu carousel 8-bit per hari
+Atas permintaan Devi, tiga carousel harian bergaya kertas krem (jalur A, A2, B, C) DIHENTIKAN dan diganti SATU carousel 8-bit per hari dari thread Threads yang viral.
+- Panduan: .claude/skills/carousel-8bit/SKILL.md. Tayang 06:47 WIB, dibuat sore sebelumnya, hanya ke Instagram @ipadevpro.
+- log.json: "track": "8bit", "design": "8bit". Yang tetap berlaku dari file ini: Aset, Aturan jangkauan v3 (kecuali nomor 2 soal template dan nomor 7 soal eksperimen cover), Aturan isi (kecuali palet), dan pencatatan followers.md serta results.md.
+- Bagian jalur A/B/C, sistem desain v2, dan kirim ulang ke Facebook di bawah adalah arsip.
+
 ## Aset
 - PENJADWALAN DAN DATA LEWAT TEBAR (sejak 24 Nov 2026). Buffer kehilangan otorisasi ke Instagram dan Threads: JANGAN memakai Buffer untuk menjadwalkan atau membaca data. Id Buffer lama di log.json dibiarkan apa adanya.
 - Akun Tebar: Instagram @ipadevpro af1f1f5a-80e0-4117-8e1d-bb5d0c4572c7; Threads @ipadevpro fec1d1ef-eb77-41b4-9b22-76782bfc615b; Facebook Page Padevi 574ee662-feb7-452e-a2b5-c12c998002e3.
