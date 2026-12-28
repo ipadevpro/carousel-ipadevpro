@@ -45,11 +45,19 @@ Supaya benar-benar terbaca di 135x240:
 - Tulisan pada benda 3D tidak terbaca: gambar lewat tempel().
 - Hal yang aslinya tak terlihat (uap, kuman) boleh digambar, tetapi katakan di layar atau caption bahwa itu ilustrasi.
 
+## 3b. Poles gambar (sudah otomatis di mesin)
+Semua teknik dikerjakan SEBELUM gambar dijadikan piksel, jadi hasilnya tetap pixel art. Otomatis: soft shadow, ambient occlusion di celah, pantulan dan cahaya HDRI langit, kulit tembus cahaya, bloom, color grade, vinyet, debu melayang, motion blur untuk benda dan kamera yang bergerak cepat (matikan dengan dunia.BLUR = False).
+Yang dipilih per episode:
+- foto(benda, 'papan'|'batu'|'keramik'|'kayu'|'granit', ukuran): tekstur foto + normal + roughness + AO map. Warnanya tetap mengikuti bahan. Pakai untuk bidang besar (dinding, meja, lantai) dengan ukuran 3-5; JANGAN untuk wajah, tokoh, atau benda kecil (jadi kotor di kisi piksel). ubin() sudah memakai granit.
+- import dunia; dunia.LANGIT = 'sunset' (bawaan), 'studio', 'night', 'forest', 'city', 'interior', 'courtyard', 'sunrise', atau None.
+Bila benda jadi pucat atau logam jadi putih rata, cahayanya berlebih: turunkan emit bahan, jangan menambah lampu.
+- DEBU = 0 di teks.py mematikan debu (mis. adegan di dalam air).
+
 ## 4. Render dan cek
     R=template/reel8bit/render.sh; E=reels/src8/<kode>
     bash $R $E siap                               # pasang Blender (sekitar 1 GB, sekali per mesin)
     bash $R $E cek3d "0.3,2,3.6,6.3,9.3,11,14.8,17.2,18.9,20.7,23,25,26.5"   # lihat PNG di cek3d/ dengan Read
-    bash $R $E 3d                                 # 420 frame, sekitar 5-15 menit: jalankan di LATAR; bisa dilanjutkan bila terputus
+    bash $R $E 3d                                 # 420 frame, sekitar 15-20 menit: jalankan di LATAR; bisa dilanjutkan bila terputus
     bash $R $E cek "0 0.7 3.6 6.3 9.3 11 14.8"    # hasil piksel + teks di cek.png, LIHAT dengan Read
     bash $R $E video                              # musik + video.mp4, sekitar 30 detik
 Bila adegan.py diubah sesudah render, hapus dulu frame adegan itu di 3d/ (nomor = detik x 15), karena frame yang sudah ada dilewati.

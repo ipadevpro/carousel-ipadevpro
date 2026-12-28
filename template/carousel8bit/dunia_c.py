@@ -8,7 +8,7 @@ from bpy_extras.object_utils import world_to_camera_view as wcv
 def vcol(name, rough=.55, sss=.15):
     m = mat(name, (1, 1, 1), rough, sss); N = m.node_tree; b = next(n for n in N.nodes if n.type == 'BSDF_PRINCIPLED')
     a = N.nodes.new('ShaderNodeVertexColor'); a.layer_name = 'c'; N.links.new(a.outputs['Color'], b.inputs['Base Color']); return m
-KULIT = vcol('kulit'); HITAM = bahan(); PUTIH = mat('putih', (.86, .88, .92), .5); PINK = mat('pinkm', (.85, .10, .28), .4, coat=.4)
+KULIT = vcol('kulit', .48, .30); HITAM = bahan(); PUTIH = mat('putih', (.86, .88, .92), .5); PINK = mat('pinkm', (.85, .10, .28), .4, coat=.4)
 SK, RD = (.80, .40, .22), (.80, .035, .05)
 def gabung(parts, vox, warna, p, halus=3):
     os_ = []
@@ -84,14 +84,15 @@ def awan(x, y, z, s): [sph(r * s, mat('awan', (.9, .95, 1), .9, emit=.5), (x + a
 def bintang(x, y, z, s, m):
     v = [(math.sin(i * math.pi / 5) * (s if i % 2 == 0 else s * .45), 0, math.cos(i * math.pi / 5) * (s if i % 2 == 0 else s * .45)) for i in range(10)]
     vv = [(a, -.08, c) for a, _, c in v] + [(a, .08, c) for a, _, c in v]; reg(mesh('b', [(x + a, y + b, z + c) for a, b, c in vv], [tuple(range(10)), tuple(range(19, 9, -1))] + [(i, i + 10, (i + 1) % 10 + 10, (i + 1) % 10) for i in range(10)], m, False))
-def dinding(g, c, hias=True):
-    grup(g); box((30, .1, 14), mat('dd' + g, c, .95), (0, 4.6, 6.9), bev=0); box((30, .16, .34), mat('ls' + g, tuple(min(1, x * 2.2 + .05) for x in c), .6), (0, 4.5, .17), bev=0)
+def dinding(g, c, tekstur='papan', ukuran=4.2):
+    """tekstur: papan, batu, keramik, kayu, granit, atau None (polos)"""
+    grup(g); o = box((30, .1, 14), mat('dd' + g, c, .8), (0, 4.6, 6.9), bev=0); tekstur and foto(o, tekstur, ukuran, .85, 1.3); box((30, .16, .34), mat('ls' + g, tuple(min(1, x * 2.2 + .05) for x in c), .6), (0, 4.5, .17), bev=0)
 def hati(x, z, s, m, y=-.5):
     pts = [(math.sin(a)**3, (13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a)) / 16) for a in [i * 6.2832 / 40 for i in range(40)]]
     return reg(mesh('h', [(x + a * s, y, z + b * s) for a, b in pts] + [(x + a * s, y + .18, z + b * s) for a, b in pts], [tuple(range(40)), tuple(range(79, 39, -1))] + [(i, i + 40, (i + 1) % 40 + 40, (i + 1) % 40) for i in range(40)], m, False))
 def potret(pose, tanpa_lantai=()):
     """pose(g) mengatur benda + view() untuk slide g, dan mengembalikan {nama: titik 3D} yang perlu diketahui posisinya di layar"""
-    TANPA_LANTAI.update(tanpa_lantai); S.render.resolution_x, S.render.resolution_y = int(720 * SC), int(900 * SC); os.makedirs(out, exist_ok=True); S.render.threads_mode = 'FIXED'; S.render.threads = 2
+    TANPA_LANTAI.update(tanpa_lantai); S.render.resolution_x, S.render.resolution_y = int(720 * SC), int(900 * SC); os.makedirs(out, exist_ok=True); S.render.threads_mode = 'FIXED'; S.render.threads = 2; siap_poles()
     for g in sys.argv[4].split(','):
         show(g); mood(0); bpy.context.view_layer.update(); pts = pose(g) or {}; bpy.context.view_layer.update()
         json.dump({k: [wcv(S, co, p).x * 180, (1 - wcv(S, co, p).y) * 225] for k, p in pts.items()}, open(f'{out}/{g}.json', 'w')); S.render.filepath = f'{out}/{g}.png'; bpy.ops.render.render(write_still=True)

@@ -85,10 +85,11 @@ def at(o, x, y, z=None, s=None):
     if s is not None: o.scale = (s, s, s * .84)
 def bead(o, x, y, r, z=0): o.location = (x, y, z + r * .80); o.scale = (r, r, r * .84)
 def mix(a, b, k): return tuple(lerp(x, y, k) for x, y in zip(a, b))
-def ubin(c1=(.05, .30, .33), c2=(.018, .15, .21), nat=(.012, .035, .05)):
+def ubin(c1=(.05, .30, .33), c2=(.018, .15, .21), nat=(.012, .035, .05), tekstur='granit'):
     """lantai papan catur; dua warna harus beda terang supaya terbaca di kisi 135x240"""
     grup('floor'); TS = 1.0; tm = [mat('ubin0', c1, .55), mat('ubin1', c2, .55)]; box((29, 21, .1), mat('nat', nat, .9), (1.5, 4.5, -.13), bev=0); proto = []
     for m in tm: proto.append(box((TS - .055, TS - .055, .14), m, (0, 0, -60), bev=.025).data)
+    if tekstur: [foto(o, tekstur, 2.2, .85, 1.2, True) for o in ALL['floor'][-2:]]
     for i in range(-13, 16):
         for j in range(-6, 15):
             o = bpy.data.objects.new('u', proto[(i + j) % 2]); col.objects.link(o); o.location = (i + .5, j + .5, -.07); b = o.modifiers.new('b', 'BEVEL'); b.width = .025; b.segments = 3; reg(o)
@@ -108,10 +109,73 @@ def tangan(g, m_tangan, m_lengan, hk=.95):
     for p, f in zip(me.polygons, AF): p.material_index = 1 if sum(AV[i].x for i in f) / len(f) > 2.15 else 0
     ho = bpy.data.objects.new('tangan', me); col.objects.link(ho); reg(ho); s_ = ho.modifiers.new('s', 'SUBSURF'); s_.levels = s_.render_levels = 2; me.shade_smooth(); ho.parent = HN
     ho.matrix_local = Matrix.Diagonal((hk, hk, hk, 1)) @ Matrix.Translation(-((R @ (Fg - E)) * K0)); return HN
+# ---- poles: tekstur foto PBR, AO, HDRI, motion blur
+def _bsdf(m): return next((n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED'), None) if m and m.use_nodes else None
+def _campur(N, a, b, k=1., mode='MULTIPLY'):
+    """a dan b: soket keluaran atau warna RGBA"""
+    x = N.nodes.new('ShaderNodeMix'); x.data_type = 'RGBA'; x.blend_type = mode; x.inputs[0].default_value = k
+    for q, v in ((6, a), (7, b)):
+        if hasattr(v, 'links'): N.links.new(v, x.inputs[q])
+        else: x.inputs[q].default_value = v
+    return x.outputs[2]
+def _dasar(N, b): I = b.inputs['Base Color']; return I.links[0].from_socket if I.links else tuple(I.default_value)
+def foto(o, nama, ukuran=3., kuat=.8, normal=1., acak=False):
+    """tempel tekstur foto (papan, batu, keramik, kayu, granit) ke benda o: warna mengikuti warna bahan, ditambah normal, roughness, dan AO map.
+    ukuran = lebar satu gambar dalam satuan adegan; acak = tiap benda memakai potongan foto lain. Panggil sesudah bentuk benda jadi."""
+    me = o.data; uv = me.uv_layers.new(name='kotak'); M_ = o.matrix_world
+    for p in me.polygons:
+        a = max(range(3), key=lambda i: abs(p.normal[i])); u, v = ((1, 2), (0, 2), (0, 1))[a]
+        for l in p.loop_indices: q = me.vertices[me.loops[l].vertex_index].co; uv.data[l].uv = (q[u] / ukuran, q[v] / ukuran)
+    for m in me.materials:
+        b = _bsdf(m)
+        if not b or 'foto' in m: continue
+        m['foto'] = nama; N = m.node_tree; U = N.nodes.new('ShaderNodeUVMap'); U.uv_map = 'kotak'; vec = U.outputs[0]
+        if acak:
+            oi = N.nodes.new('ShaderNodeObjectInfo'); k = N.nodes.new('ShaderNodeVectorMath'); k.operation = 'SCALE'; k.inputs[0].default_value = (7.3, 3.1, 0); N.links.new(oi.outputs['Random'], k.inputs['Scale'])
+            g = N.nodes.new('ShaderNodeVectorMath'); N.links.new(vec, g.inputs[0]); N.links.new(k.outputs[0], g.inputs[1]); vec = g.outputs[0]
+        def gb(j, data=True):
+            t = N.nodes.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(os.path.join(HERE, 'tekstur', f'{nama}_{j}.jpg'), check_existing=True); N.links.new(vec, t.inputs[0])
+            if data: t.image.colorspace_settings.name = 'Non-Color'
+            return t
+        t = gb('warna', False); px = t.image.pixels[:]; n = len(px) // 4; rt = max(.02, sum(.3 * px[i * 4] + .6 * px[i * 4 + 1] + .1 * px[i * 4 + 2] for i in range(0, n, 97)) / len(range(0, n, 97)))
+        rt = ((rt + .055) / 1.055)**2.4      # rata-rata terang foto (linear) -> supaya warna bahan tetap
+        bw = N.nodes.new('ShaderNodeRGBToBW'); N.links.new(t.outputs[0], bw.inputs[0]); d = N.nodes.new('ShaderNodeMath'); d.operation = 'DIVIDE'; d.inputs[1].default_value = rt; N.links.new(bw.outputs[0], d.inputs[0])
+        c = _campur(N, _dasar(N, b), d.outputs[0], kuat); c = _campur(N, c, gb('ao').outputs[0], .8); N.links.new(c, b.inputs['Base Color'])
+        r0 = b.inputs['Roughness'].default_value; r = N.nodes.new('ShaderNodeMath'); r.operation = 'MULTIPLY_ADD'; r.inputs[1].default_value = .7; r.inputs[2].default_value = r0 - .42; r.use_clamp = True; N.links.new(gb('kasar').outputs[0], r.inputs[0]); N.links.new(r.outputs[0], b.inputs['Roughness'])
+        nm = N.nodes.new('ShaderNodeNormalMap'); nm.uv_map = 'kotak'; nm.inputs['Strength'].default_value = normal; N.links.new(gb('normal').outputs[0], nm.inputs['Color']); N.links.new(nm.outputs[0], b.inputs['Normal'])
+    return o
+def ao_semua(k=.65, jarak=.45):
+    """gelapkan celah dan pertemuan benda (ambient occlusion) di semua bahan yang tidak bening / tidak menyala"""
+    for m in bpy.data.materials:
+        b = _bsdf(m)
+        if not b or 'ao' in m or b.inputs['Transmission Weight'].default_value > 0 or b.inputs['Alpha'].default_value < 1 or b.inputs['Emission Strength'].default_value > 1 or b.inputs['Metallic'].default_value > .5: continue
+        m['ao'] = 1; N = m.node_tree; a = N.nodes.new('ShaderNodeAmbientOcclusion'); a.samples = 2; a.inputs['Distance'].default_value = jarak
+        N.links.new(_campur(N, _dasar(N, b), a.outputs['AO'], k), b.inputs['Base Color'])
+def langit(nama='sunset', pantul=.10, isi=.04, putar=.6):
+    """HDRI langit sungguhan: city, courtyard, forest, interior, night, studio, sunrise, sunset. pantul = di benda mengilap, isi = cahaya lembut ke semua benda"""
+    N = _n; f = os.path.join(bpy.utils.resource_path('LOCAL'), 'datafiles/studiolights/world', nama + '.exr'); e = N.nodes.new('ShaderNodeTexEnvironment'); e.image = bpy.data.images.load(f, check_existing=True)
+    mp = N.nodes.new('ShaderNodeMapping'); mp.inputs['Rotation'].default_value = (0, 0, putar); N.links.new(_t.outputs['Generated'], mp.inputs[0]); N.links.new(mp.outputs[0], e.inputs[0])
+    N.links.new(_campur(N, _r.outputs[0], e.outputs[0], pantul, 'ADD'), _h.inputs[6])
+    c = N.nodes.new('ShaderNodeBackground'); N.links.new(e.outputs[0], c.inputs[0]); c.inputs[1].default_value = isi; a = N.nodes.new('ShaderNodeAddShader'); N.links.new(BGN.outputs[0], a.inputs[0]); N.links.new(c.outputs[0], a.inputs[1])
+    z = N.nodes.new('ShaderNodeMixShader'); N.links.new(_p.outputs['Is Camera Ray'], z.inputs[0]); N.links.new(a.outputs[0], z.inputs[1]); N.links.new(BGN.outputs[0], z.inputs[2]); N.links.new(z.outputs[0], _m.inputs[1])
+def _aktif(): return [x for k_ in (CUR, 'floor') if not (k_ == 'floor' and CUR in TANPA_LANTAI) for x in ALL.get(k_, [])] + [co]
+def _pose3(): return {o: (o.location.copy(), o.rotation_euler.copy(), o.scale.copy()) for o in _aktif()}
+def _kunci(a, b, batas):
+    """beri 2 keyframe pada benda yang bergerak antara pose a dan b (awal dan akhir bukaan rana) -> daftar benda; kosong bila geraknya kecil"""
+    g = []; besar = 0
+    for o, p in a.items():
+        q = b[o]; d = max((p[0] - q[0]).length, max(abs(x - y) for x, y in zip(p[1], q[1])), (p[2] - q[2]).length)
+        if d > 1e-4: g.append(o); besar = max(besar, d)
+    if besar < batas: return []
+    for f, z in ((1, a), (2, b)):
+        for o in g:
+            o.location, o.rotation_euler, o.scale = z[o]
+            for c in ('location', 'rotation_euler', 'scale'): o.keyframe_insert(c, frame=f)
+    return g
 # ---- cahaya
 def light(loc, tgt, e, size, c):
     l = bpy.data.lights.new('l', 'AREA'); l.energy = e; l.size = size; l.color = c; o = bpy.data.objects.new('l', l); o.location = loc; o.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); col.objects.link(o); return o
-KEY = light((-3.2, -1.5, 5.5), (0, 0, 0), 420, 1.0, (1, .80, .55)); RIM = light((4, 4, 4), (0, 0, .3), 330, 1.5, (.42, .62, 1)); FIL = light((1, -6, 3), (0, 0, .5), 110, 3, (.75, .7, 1))
+KEY = light((-3.2, -1.5, 5.5), (0, 0, 0), 420, 2.2, (1, .80, .55)); RIM = light((4, 4, 4), (0, 0, .3), 330, 1.5, (.42, .62, 1)); FIL = light((1, -6, 3), (0, 0, .5), 110, 3, (.75, .7, 1))
 PAN = []      # jendela palsu yang terpantul di raksa
 pm = mat('pantul', (1, .93, .78), .5, emit=7)
 for i in range(2):
@@ -138,12 +202,22 @@ def mood(k, dark=0):
     BGN.inputs[0].default_value = (*mix((.07, .08, .16), (.10, .02, .22), k), 1); BGN.inputs[1].default_value = .8; _h.inputs[7].default_value = (*mix((1, 1, 1), (.9, .62, 1), k), 1)
     KEY.data.energy = 420 * (1 - .65 * k) * (1 - dark); KEY.data.color = mix((1, .80, .55), (.85, .35, 1), k); RIM.data.color = mix((.42, .62, 1), (.2, .9, 1), k)
 
+BLUR = True; LANGIT = 'sunset'      # adegan.py boleh menggantinya: import dunia; dunia.LANGIT = 'night'
+def siap_poles():
+    if LANGIT: langit(LANGIT)
+    ao_semua(); S.render.motion_blur_shutter = 1; S.render.motion_blur_position = 'START'
 def jalan(pose, nama, tanpa_lantai=()):
     """nama(t) -> nama grup adegan; pose(t, g) menggerakkan benda dan kamera"""
     TANPA_LANTAI.update(tanpa_lantai); a = sys.argv[4]; S.render.threads_mode = 'FIXED'; S.render.threads = 1 if '/' in a else 2; os.makedirs(out, exist_ok=True)
     ns = [n for n in range(FPS3 * DUR) if n % int(a.split('/')[1]) == int(a.split('/')[0])] if '/' in a else [int(float(x) * FPS3) for x in a.split(',')]
-    S.render.resolution_x, S.render.resolution_y = int(360 * SC), int(640 * SC)
+    S.render.resolution_x, S.render.resolution_y = int(360 * SC), int(640 * SC); siap_poles()
     for n in ns:
         f = os.path.join(out, f'{n:04d}.png')
         if '/' in a and os.path.exists(f): continue      # bisa dilanjutkan bila terputus
-        t = n / FPS3 + .001; g = nama(t); show(g); mood(0); pose(t, g); S.render.filepath = f; bpy.ops.render.render(write_still=True)
+        t = n / FPS3 + .001; g = nama(t); show(g); t2 = t + .4 / FPS3; K_ = []; S.render.filepath = f
+        if BLUR and t2 < DUR and nama(t2) == g: mood(0); pose(t2, g); p2 = _pose3(); mood(0); pose(t, g); K_ = _kunci(_pose3(), p2, .035)
+        else: mood(0); pose(t, g)
+        S.render.use_motion_blur = bool(K_)
+        if K_: S.frame_set(1)
+        bpy.ops.render.render(write_still=True)
+        for o in K_: o.animation_data_clear()

@@ -27,7 +27,26 @@ def tsp(s, col, sc=1, outline=True):
     if outline: r[o] = OUT + (255,)
     r[a] = tuple(col) + (255,)
     return Image.fromarray(r, 'RGBA')
-def grade(im): return ImageEnhance.Contrast(ImageEnhance.Color(im.convert('RGB')).enhance(1.35)).enhance(1.10)
+def grade0(im): return ImageEnhance.Contrast(ImageEnhance.Color(im.convert('RGB')).enhance(1.35)).enhance(1.10)
+def grade(im):
+    """bloom (cahaya terang merembes), bayangan ke ungu-biru, terang ke hangat, vinyet halus, lalu kontras"""
+    im = im.convert('RGB'); a = np.asarray(im, float) / 255; h, w = a.shape[:2]; L = a.max(-1, keepdims=True); g = Image.fromarray((a * np.clip((L - .82) / .18, 0, 1) * 255).astype(np.uint8))
+    for r, k in ((w * .012, .16), (w * .05, .22)): a = 1 - (1 - a) * (1 - np.asarray(g.filter(ImageFilter.GaussianBlur(r)), float) / 255 * k)
+    L = (a @ [.3, .6, .1])[..., None]; a = a + (1 - L)**3 * [.010, -.004, .040] + L**2 * [.030, .012, -.030]
+    y, x = np.mgrid[0:h, 0:w]; a = a * (1 - .22 * np.clip(np.hypot((x / w - .5) * 1.1, y / h - .5) - .28, 0, 1)[..., None] / .45)
+    return grade0(Image.fromarray((a.clip(0, 1) * 255).astype(np.uint8)))
+def debu(im, t=0, n=26, y0=0, y1=None, c=((255, 244, 214), (255, 215, 150)), seed=3):
+    """partikel debu melayang satu piksel, berkelip; dipanggil sesudah pixelize, sebelum teks"""
+    p = im.load(); y1 = y1 or im.height
+    for i in range(n):
+        r = random.Random(i * 7 + seed); k = (r.random() + t * r.uniform(.02, .05)) % 1; x = int(im.width * r.random() + 5 * math.sin(t * r.uniform(.4, 1.) + i)) % im.width; y = int(y1 - k * (y1 - y0 - 1)) - 1; v = math.sin(math.pi * k) * (.5 + .5 * math.sin(t * r.uniform(1.5, 3) + i * 2.1))
+        if v < .22: continue
+        q = p[x, y]
+        if sum(q) > 560: continue
+        f = .85 if v > .6 else .45; p[x, y] = tuple(int(a + (b - a) * f) for a, b in zip(q, c[i % 2]))
+        if v > .8 and i % 5 == 0 and 0 < x < im.width - 1 and y0 < y < y1 - 1:
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)): z = p[x + dx, y + dy]; p[x + dx, y + dy] = tuple(int(a + (b - a) * .35) for a, b in zip(z, c[i % 2]))
+    return im
 def vapor(im, t, src, a=1., seed=0, up=230, n=26, spread=70, drift=0):
     """uap digambar bergaya: gumpalan tembus pandang (aslinya tidak terlihat)"""
     L = Image.new('L', im.size); d = ImageDraw.Draw(L)
@@ -92,6 +111,7 @@ def lut_for(t):      # tiap adegan punya palet 28 warna sendiri
     return LP[k]
 def frame(n):
     t = n / FPS; im = pixelize(small2(raw(t)), lut_for(t))
+    if getattr(M, 'DEBU', 26): debu(im, t, getattr(M, 'DEBU', 26))
     if hasattr(M, 'tempel'): M.tempel(im, t)
     n = round(2 * beat(t))
     if n: im = Image.fromarray(np.pad(np.array(im)[n:], ((0, n), (0, 0), (0, 0)), mode='edge'))

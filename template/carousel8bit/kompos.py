@@ -32,7 +32,7 @@ def label(im, s, x, y, c=WHITE):
 def silang(im, titik, s=15): cross(im, int(titik[0]), int(titik[1]), s, 1)
 def sampul(im, a, b): kotak(im, 171, 206, RED); text(im, a, GW / 2, 178); text(im, b, GW / 2, 191, RED)
 def buat(n):
-    r = Image.open(f'{EP}/3d/{n}.png'); im = small(grade(r).resize((GW * 3, GH * 3), Image.BICUBIC), GW, GH); im = pixelize(im, mkpal([im], 32)); a, b, c, bar = T.S[n]
+    r = Image.open(f'{EP}/3d/{n}.png'); im = small(grade(r).resize((GW * 3, GH * 3), Image.BICUBIC), GW, GH); im = debu(pixelize(im, mkpal([im], 32)), n * 3.7, 34, 54, 170); a, b, c, bar = T.S[n]
     if hasattr(T, 'tempel'): T.tempel(im, n, json.load(open(f'{EP}/3d/{n}.json')))
     judul(im, a, b, c)
     if n == 1: sampul(im, *T.JANGAN)

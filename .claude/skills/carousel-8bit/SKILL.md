@@ -42,6 +42,13 @@ Folder: YYYY-MM-DD-slug/src/ (tanggal TAYANG) berisi adegan.py, teks.py, caption
 - teks.py: judul KAPITAL maks 16 huruf per baris; isi maks 4 baris, sekitar 26 huruf per baris (kompos.py berhenti dengan "KEPANJANGAN" bila lebih); *kata* = sorot kuning, 1-3 per slide. Tanpa emoji, panah, em dash.
 - Hal yang aslinya tak terlihat (kuman, uap) boleh digambar, tetapi sebutkan di caption bahwa itu ilustrasi.
 
+## 3b. Poles gambar (sudah otomatis di mesin)
+Semua teknik dikerjakan SEBELUM gambar dijadikan piksel, jadi hasilnya tetap pixel art. Otomatis: soft shadow, ambient occlusion di celah, pantulan dan cahaya HDRI langit, kulit tembus cahaya, bloom, color grade, vinyet, debu melayang.
+Yang dipilih per episode:
+- foto(benda, 'papan'|'batu'|'keramik'|'kayu'|'granit', ukuran): tekstur foto + normal + roughness + AO map. Warnanya tetap mengikuti bahan. Pakai untuk bidang besar (dinding, meja, lantai) dengan ukuran 3-5; JANGAN untuk wajah, tokoh, atau benda kecil (jadi kotor di kisi piksel). ubin() sudah memakai granit; dinding('n', warna, tekstur, ukuran) memakai papan. Ganti teksturnya sesuai tempat: keramik untuk kamar mandi, batu untuk luar rumah, kayu untuk kelas.
+- import dunia; dunia.LANGIT = 'sunset' (bawaan), 'studio', 'night', 'forest', 'city', 'interior', 'courtyard', 'sunrise', atau None.
+Bila benda jadi pucat atau logam jadi putih rata, cahayanya berlebih: turunkan emit bahan, jangan menambah lampu.
+
 ## 4. Render dan cek
     R=template/carousel8bit/render.sh; E=<folder>/src
     bash $R $E siap            # pasang Blender (sekali per mesin, sekitar 1 menit)
