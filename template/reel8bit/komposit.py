@@ -125,7 +125,7 @@ if __name__ == '__main__':
     kurang = [n for n in range(15 * DUR) if not os.path.exists(f'{EP}/3d/{n:04d}.png')]
     if kurang: sys.exit(f'GAGAL: {len(kurang)} frame 3D belum ada, mis. {kurang[:5]}')
     [lut_for(a[0]) for _, a in M.SHOT]
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{PW}x{PH}', '-r', str(FPS), '-i', '-', '-i', f'{EP}/musik.wav', '-vf', 'scale=1080:1920:flags=neighbor,format=yuv420p', '-c:v', 'libx264', '-preset', 'fast', '-b:v', '9M', '-maxrate', '14M', '-bufsize', '20M', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', str(DUR), '-movflags', '+faststart', f'{EP}/video.mp4'], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{PW}x{PH}', '-r', str(FPS), '-i', '-', '-i', f'{EP}/musik.wav', '-vf', 'scale=1080:1920:flags=neighbor,format=yuv420p', '-c:v', 'libx264', '-preset', 'fast', '-b:v', '9M', '-maxrate', '14M', '-bufsize', '20M', '-af', 'lowpass=f=17000,volume=-0.8dB', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', str(DUR), '-movflags', '+faststart', f'{EP}/video.mp4'], stdin=subprocess.PIPE)
     with Pool() as pool:
         for b in pool.imap(frame, range(FPS * DUR), 6): p.stdin.write(b)
     p.stdin.close(); sys.exit(p.wait())
