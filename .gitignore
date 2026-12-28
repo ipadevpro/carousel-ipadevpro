@@ -4,3 +4,9 @@ __pycache__/
 reels/src/**/*.mp4
 reels/src/**/*.jpg
 reels/src/**/vo.mp3
+reels/src8/**/3d/
+reels/src8/**/cek3d/
+reels/src8/**/*.log
+reels/src8/**/*.png
+reels/src8/**/*.wav
+reels/src8/**/*.mp4

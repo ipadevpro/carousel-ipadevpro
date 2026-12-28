@@ -24,6 +24,10 @@ Skill terpasang di .claude/skills/. Baca .claude/skills/ig-ipadevpro/SKILL.md, i
 - Soft selling RPP: Jalur C selalu (kartu CTA "DM saya RPP"); Jalur A pagi SOFT_SELLING = True hanya Selasa, Kamis, Sabtu (hari tanpa jalur C). Jalur A2 dan B tanpa promosi produk.
 Sebelum membuat post, cek log.json: kalau tanggal+jalur (A, A2, B, C) sudah ada, lewati jalur tersebut.
 
+## Reel terjadwal (pukul 11:00 WIB, dibuat tugas terpisah sehari sebelumnya)
+- Rabu dan Minggu: Reel 3D bersuara (.claude/skills/reel-3d, reels/antrean.json).
+- Senin, Kamis, Sabtu: Reel 8-bit bermusik (.claude/skills/reel-8bit, reels/antrean-8bit.json).
+
 ## Jalur A: personifikasi edukasi (konversi thread viral)
 - Sumber: Tebar get_post_performance akun Threads fec1d1ef-eb77-41b4-9b22-76782bfc615b (days 14-30, views dan "kali lipat views biasa"), lalu Tebar get_post (platform post id + account_id) untuk isi thread penuh. Pilih format personifikasi (organ/penyakit/benda bercerita, "JANGAN ... DAN JANGAN ...", suara orang pertama) dengan views tertinggi yang belum ada di log.json.
 - Gaya: sistem desain v2 (lihat bagian "Sistem desain v2"). Salin template/faring/gen_faring.py ke <folder>/src/, ganti isi daftar A (contoh lengkap: Leptin) dan maskot/ilustrasi bila tokohnya lain (flat 3 nada, outline tinta 7px, bayangan datar #BCCADA). Nama seri tetap "Seri Jangan Dulu" (bar atas). Kartu CTA slide 6 sudah memuat ajakan follow. Set SOFT_SELLING = True hanya untuk jalur A pagi pada Selasa/Kamis/Sabtu (RPP_LINE otomatis masuk ke kartu CTA slide 6).
