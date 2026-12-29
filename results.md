@@ -134,6 +134,9 @@ Satu baris per carousel, diisi otomatis setelah carousel tayang minimal 24 jam. 
 | 2026-12-26 15:47 | A2 | Enterotoksin Stafilokokus / Si Tahan Panas (muntah berkali-kali setelah nasi kotak hajatan bukan masuk angin; jangan dikerok atau diberi obat diare dewasa) | 2.953 (2.943 saat dikonversi) | reach 248 / views 544 | 3 | 0 | 0 | 1 | 0 follows; 0,5x views biasa (early); cover v3 pertama ("Anak muntah setelah makan nasi kotak? Jangan..."); metrik Tebar per 2026-12-28 05:15 WIB |
 | 2026-12-26 20:13 | B | Pesannya belum kamu balas. (batas juga bentuk peduli) | - | reach 273 / views 551 | 3 | 0 | 3 | 0 | 0 follows; 0,5x views biasa (early); metrik Tebar per 2026-12-28 05:15 WIB |
 | 2026-12-27 06:47 | A | Arteri Meningea Media / Si Pipa di Balik Pelipis (anak terbentur kepala, sempat segar, lalu muntah dan mengantuk; cover v3) | 6.770 | reach 193 / views 444 | 1 | 0 | 1 | 0 | 0 follows; 0,4x views biasa (early); metrik Tebar per 2026-12-28 15:18 WIB. Pelajaran: hook tanya + Jangan saja tidak cukup saat libur; topik yang disebar orang (shares thread) lebih layak dicoba berikutnya |
+| 2026-12-27 15:47 | A2 | Otot Trapezius / Si Selendang Penahan Kepala (leher kaku setelah libur panjang; cover v3) | 6.940 | reach 208 / views 516 | 2 | 0 | 0 | 0 | 0 follows; 0,6x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB |
+| 2026-12-27 20:13 | C | LKPD-nya tebal. Murid fokus di mana? | - | reach 202 / views 420 | 6 | 0 | 4 | 0 | 0 follows; 0,5x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB |
+| 2026-12-28 06:47 | A | Duri Bulu Babi / Si Jarum Hitam yang Rapuh (cover v3) | 3.901 | reach 342 / views 692 | 2 | 0 | 4 | 6 | 1 follow (1,45 per 1.000 views); 0,8x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB. Pelajaran: dari tiga carousel ini hanya kejadian mendadak dengan tindakan keliru yang jelas yang dibagikan dan memberi follow, jadi utamakan pola itu untuk 8-bit |
 
 ## Reels (dibuat di luar pipeline, hanya dicatat)
 
