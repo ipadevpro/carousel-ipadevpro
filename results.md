@@ -137,6 +137,9 @@ Satu baris per carousel, diisi otomatis setelah carousel tayang minimal 24 jam. 
 | 2026-12-27 15:47 | A2 | Otot Trapezius / Si Selendang Penahan Kepala (leher kaku setelah libur panjang; cover v3) | 6.940 | reach 208 / views 516 | 2 | 0 | 0 | 0 | 0 follows; 0,6x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB |
 | 2026-12-27 20:13 | C | LKPD-nya tebal. Murid fokus di mana? | - | reach 202 / views 420 | 6 | 0 | 4 | 0 | 0 follows; 0,5x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB |
 | 2026-12-28 06:47 | A | Duri Bulu Babi / Si Jarum Hitam yang Rapuh (cover v3) | 3.901 | reach 342 / views 692 | 2 | 0 | 4 | 6 | 1 follow (1,45 per 1.000 views); 0,8x views biasa (early); metrik Tebar per 2026-12-29 15:17 WIB. Pelajaran: dari tiga carousel ini hanya kejadian mendadak dengan tindakan keliru yang jelas yang dibagikan dan memberi follow, jadi utamakan pola itu untuk 8-bit |
+| 2026-12-28 15:47 | A2 | Otot Tibialis Posterior / Si Penopang Lengkung (tulang kering nyeri setelah tes lari; cover v3) | 2.423 | reach 161 / views 386 | 2 | 0 | 0 | 0 | 0 follows; 0,6x views biasa (early); metrik Tebar per 2026-12-30 15:17 WIB |
+| 2026-12-28 20:13 | C | "Sudah selesai, Bu!" Lalu apa? | - | reach 224 / views 505 | 2 | 0 | 0 | 0 | 0 follows; 0,8x views biasa (early); metrik Tebar per 2026-12-30 15:17 WIB |
+| 2026-12-29 06:47 | 8bit | Balita membenturkan kepala ke bantal (carousel 8-bit pertama) | - | reach 1.124 / views 2.274 | 14 | 0 | 2 | 6 | 0 follows; 3,6x views biasa (early), 2,64 shares per 1.000 views; metrik Tebar per 2026-12-30 15:17 WIB. Pelajaran: views naik jauh di atas carousel lama, tapi belum ada follow dan saves rendah, jadi pakai thread yang paling banyak dibagikan dan langkah yang layak disimpan |
 
 ## Reels (dibuat di luar pipeline, hanya dicatat)
 
