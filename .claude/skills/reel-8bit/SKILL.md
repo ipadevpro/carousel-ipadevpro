@@ -13,9 +13,17 @@ Contoh lengkap yang disukai Devi: reels/src8/raksa/ (adegan.py, teks.py, musik.p
 Mesin: template/reel8bit/ (dunia.py = 3D, komposit.py = piksel + teks, musik8.py = musik, render.sh). Jangan mengubah mesin untuk satu episode.
 Baca juga .claude/skills/ig-ipadevpro/SKILL.md dan .claude/skills/ig-reel/SKILL.md.
 
-## 1. Topik: 8-bit SAINS (permintaan Devi, 31 Des 2026)
-Semua Reel 8-bit baru bertema sains: fisika, kimia, biologi, bumi dan antariksa. BUKAN topik penyakit, gejala, atau parenting.
-Tetap pakai hook yang terbukti: kejadian sehari-hari + "Jangan X!", lalu SAINSNYA jadi inti cerita (zat, gaya, energi, atau partikel sebagai tokoh). Jangan jadi trivia tanpa situasi: Reel fakta sains lama tanpa larangan umumnya hanya 400-1.800 views, sedangkan "Termometer raksa pecah? Jangan disapu" 2.674 views dalam 4 jam dengan skip rate 27% (median Reel lain 45%).
+## 1. Tiga seri bergantian (permintaan Devi, 31 Des 2026)
+| Tayang | Seri | Isi |
+|---|---|---|
+| Senin | `personifikasi` | seperti raksa: benda/zat/organ bercerita sebagai "AKU ...". Sumber thread/carousel viral minimal 5x views biasa; topik kesehatan boleh, hanya klaim di sumbernya |
+| Kamis | `balap` | balapan bulan lahir: ikuti .claude/skills/reel-balap/SKILL.md, bukan bagian 2-4 di bawah |
+| Sabtu | `sains` | gejala fisika/kimia/bumi dijelaskan lewat kejadian: apa yang terjadi, kenapa, cara benarnya. Tanpa tokoh "aku" |
+Tulis "seri" di reels/antrean-8bit.json.
+
+### Seri sains
+Bukan topik penyakit, gejala, atau parenting. Adegan 9.9-12.3 dipakai untuk istilah atau prinsip sainsnya, bukan perkenalan tokoh.
+Tetap pakai hook yang terbukti: kejadian sehari-hari + "Jangan X!", lalu SAINSNYA jadi inti cerita. Jangan jadi trivia tanpa situasi: Reel fakta sains lama tanpa larangan umumnya hanya 400-1.800 views, sedangkan "Termometer raksa pecah? Jangan disapu" 2.674 views dalam 4 jam dengan skip rate 27% (median Reel lain 45%).
 Harus punya: situasi yang langsung dikenali, satu tindakan keliru yang umum, BENDA jelas, dan perubahan yang bisa dilihat (pecah, menyebar, memuai, meletus, menguap). Hindari 3D alat kelamin, luka terbuka, anak terluka.
 Ambil dari reels/topik-sains-8bit.json (status "ide"), atau thread/carousel @ipadevpro yang bertema sains dan minimal 5x views biasa. Lewati yang ada di reels/antrean-8bit.json, reels/antrean.json, log.json, atau tabel Reels results.md. Bila ide tinggal kurang dari 4, tambah yang baru.
 FAKTA: isi bank topik baru ide, BELUM diperiksa. Bila sumbernya thread/carousel, pakai klaim yang ada di sana saja. Bila dari bank topik, cek tiap klaim, angka, dan langkah aman dengan WebSearch ke minimal 2 sumber tepercaya (lembaga resmi, universitas, buku teks, jurnal). Tulis di reels/src8/<kode>/sumber.md: klaim, URL, dan apa yang dikatakan sumber. Klaim yang tidak terkonfirmasi dibuang; bila larangannya sendiri tidak terkonfirmasi, ganti topik. Kalimat bersyarat tetap bersyarat.

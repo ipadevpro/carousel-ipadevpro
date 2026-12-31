@@ -1,5 +1,7 @@
 # Pipeline harian: 3 carousel Instagram @ipadevpro (dijadwalkan lewat Tebar)
 
+**CAROUSEL INSTAGRAM DIHENTIKAN (permintaan Devi, 31 Des 2026).** Tugas terjadwalnya sudah dihapus; Instagram hanya Reel. Bagian carousel di bawah adalah arsip, jangan membuat carousel kecuali Devi meminta lagi.
+
 ## BERLAKU SEJAK 28 DES 2026: satu carousel 8-bit per hari
 Atas permintaan Devi, tiga carousel harian bergaya kertas krem (jalur A, A2, B, C) DIHENTIKAN dan diganti SATU carousel 8-bit per hari dari thread Threads yang viral.
 - Panduan: .claude/skills/carousel-8bit/SKILL.md. Tayang 06:47 WIB, dibuat sore sebelumnya, hanya ke Instagram @ipadevpro.
@@ -32,7 +34,7 @@ Sebelum membuat post, cek log.json: kalau tanggal+jalur (A, A2, B, C) sudah ada,
 
 ## Reel terjadwal (pukul 11:00 WIB, dibuat tugas terpisah sehari sebelumnya)
 - Rabu dan Minggu: Reel 3D bersuara (.claude/skills/reel-3d, reels/antrean.json).
-- Senin, Kamis, Sabtu: Reel 8-bit bermusik (.claude/skills/reel-8bit, reels/antrean-8bit.json). Sejak 31 Des 2026 topik barunya khusus SAINS; ide di reels/topik-sains-8bit.json.
+- Senin, Kamis, Sabtu: Reel 8-bit bermusik (.claude/skills/reel-8bit, reels/antrean-8bit.json). Tiga seri: Senin personifikasi, Kamis balapan bulan lahir (.claude/skills/reel-balap), Sabtu 8-bit sains (ide di reels/topik-sains-8bit.json).
 
 ## Jalur A: personifikasi edukasi (konversi thread viral)
 - Sumber: Tebar get_post_performance akun Threads fec1d1ef-eb77-41b4-9b22-76782bfc615b (days 14-30, views dan "kali lipat views biasa"), lalu Tebar get_post (platform post id + account_id) untuk isi thread penuh. Pilih format personifikasi (organ/penyakit/benda bercerita, "JANGAN ... DAN JANGAN ...", suara orang pertama) dengan views tertinggi yang belum ada di log.json.
