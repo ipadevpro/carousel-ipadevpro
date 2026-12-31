@@ -119,5 +119,16 @@
     "musik": "gaya rock",
     "ig_post_id": "6c25c638-ea4a-4739-9c59-5ec56089bd7c",
     "tayang": "2027-01-30T11:00:00+07:00"
+  },
+  {
+    "kode": "pacet",
+    "seri": "personifikasi",
+    "status": "terjadwal",
+    "judul": "Pacet menempel di kaki? Jangan ditarik paksa",
+    "sumber": "reels/src8/pacet/sumber.md",
+    "folder": "reels/src8/pacet",
+    "musik": "gaya mars",
+    "ig_post_id": "50651a22-f5c6-4da9-9a7d-3e8da4d61515",
+    "tayang": "2027-01-11T11:00:00+07:00"
   }
 ]
