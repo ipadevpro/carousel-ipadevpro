@@ -15,6 +15,9 @@ def tabung(g):
     for j in range(5): f += [(j * N + i, j * N + (i + 1) % N, (j + 1) * N + (i + 1) % N, (j + 1) * N + i) for i in range(N)]
     par(reg(mesh('tube', v, f, TUBE)), e); box((1.3, .12, .16), BIRU, (0, 0, 1.92), p=e, bev=.03); box((.80, .06, .42), MERAH, (0, -.36, .72), p=e, bev=.02); box((.70, .06, .16), BIRU, (0, -.42, .30), p=e, bev=.02); return e
 TA = tabung('A'); PS = [sph(1, PASTA, seg=18) for _ in range(16)]
+CELANA = mat('celana', (.03, .06, .22), .9); LUKA = mat('luka', (.85, .05, .03), .4, coat=.4, emit=.10); BT = empty()      # betis yang kena: kaki, celana, sepatu, tanda merah
+lathe([(.20, .30), (.21, .55), (.27, .85), (.39, 1.25), (.43, 1.65), (.38, 2.1), (.33, 2.45), (.37, 2.75), (.42, 3.2)], KULIT, BT); lathe([(.60, 2.75), (.64, 2.72), (.62, 3.4), (.70, 7.5)], CELANA, BT); lathe([(.21, .22), (.25, .24), (.25, .72), (.28, .74), (.28, .84), (.22, .84)], PUTIH, BT)
+sph(1, HITAM, (0, -.28, .20), (.30, .62, .24), BT); sph(1, PUTIH, (0, -.28, .07), (.33, .66, .09), BT); LK = sph(1, LUKA, (0, -.36, 1.55), (.001,) * 3, BT)
 kulit_potong('B'); TB = tabung('B'); PB = [sph(1, PASTA, (-2.5 + i * .27, .4 + .25 * (i % 2), 2.32), (.001,) * 3, seg=18) for i in range(20)]; PN = [(sph(1, (A1, A2, A3)[i % 3], seg=16), rnd.uniform(-2.2, 2.2), rnd.uniform(.2, 1.4), rnd.uniform(.16, .30), rnd.uniform(0, 6)) for i in range(22)]
 latar('C', mat('bata', (.72, .30, .20), .8), 'batu', 3.4, 3); MC, EC = mascot('C', EPI, 1.25); grup('C'); PC = [(sph(1, (A1, A2, A3)[i % 3], seg=16), i * .7, rnd.uniform(1.6, 2.6), rnd.uniform(.3, 4.2), rnd.uniform(.14, .32)) for i in range(18)]
 latar('D1', mat('d1', (.10, .40, .38), .8), 'keramik', 3.2, 3); grup('D1'); BO = empty(); lathe([(0, 0), (.62, 0), (.68, .1), (.68, 1.7), (.52, 2.15), (.24, 2.5), (.22, 3.0)], KECAP, BO); lathe([(0, 3.45), (.26, 3.42), (.28, 2.95), (.24, 2.9)], MERAH, BO); lathe([(.70, .5), (.70, 1.45)], KUN, BO); box((.62, .1, .5), MERAH, (0, -.68, .98), p=BO, bev=.02); PR = empty(); lathe([(0, 0), (1.0, .02), (1.25, .16), (1.22, .20), (0, .08)], PUTIH, PR); box((1.5, .85, .72), KUN, (0, 0, .46), p=PR, bev=.07); box((.34, .87, .74), mat('kertas', (.92, .92, .96), .6), (.60, 0, .46), p=PR, bev=.05)
@@ -27,8 +30,9 @@ def pose(t, g):
     if g == 'A':
         j = .02 * math.sin(t * 70); KN.location = (.35, -.25, 1.15 + j); RD.rotation_euler = (PIH, t * 6, 0)
         for o, p, y, r in AS: q = (t * .8 + p) % 1; o.location = (1.95 + 1.7 * q, -.3 + y * q, 1.05 + 1.2 * q * q); s = r * (.4 + 1.5 * q); o.scale = (s, s, s)
-        e = ease(t, 1.5, 2.3); a = math.radians(38); TA.location = (lerp(3.4, 1.0, e), -1.35, lerp(5, 2.75, e) + .06 * math.sin(t * 8)); TA.rotation_euler = (0, a, 0)
-        for i, o in enumerate(PS): q = ease(t, 2.35 + i * .06, 2.6 + i * .06); r = .17 * q + .001; o.location = (.72 - i * .10, -1.0 - .1 * (i % 2), 1.82 + .05 * math.sin(i * 2)); o.scale = (r, r, r)
+        k = ease(t, .1, .7); BT.location = (lerp(3.2, .32, k) + .05 * math.sin(t * 45) * max(0, 1 - abs(t - .95) / .35), -1.35, 0); q = ease(t, .7, 1.0) * (1 + .10 * math.sin(t * 9)) + .001; LK.scale = (.25 * q, .10 * q, .36 * q)
+        e = ease(t, 1.5, 2.3); a = math.radians(42); TA.location = (lerp(3.8, 1.14, e), -2.0, lerp(5, 2.62, e) + .05 * math.sin(t * 8)); TA.rotation_euler = (0, a, 0)
+        for i, o in enumerate(PS): q = ease(t, 2.35 + i * .06, 2.6 + i * .06); r = .15 * q + .001; o.location = (.32 + .17 * math.sin(i * 1.9), -1.80 - .03 * (i % 2), 1.98 - i * .055); o.scale = (r, r, r)
         u = ease(t, 0, 4.8); view((lerp(-.7, 0, u), lerp(-9.4, -8.7, u), 3.0), (-.15, 0, 2.15), 38)
     elif g == 'B':
         k = ease(t, 4.9, 6.6); TB.location = (lerp(-2.6, 3.8, k), .1, 3.0 + .8 * ease(t, 6.3, 6.7)); TB.rotation_euler = (0, math.radians(25), 0)
