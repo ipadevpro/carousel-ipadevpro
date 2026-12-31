@@ -13,10 +13,13 @@ Contoh lengkap yang disukai Devi: reels/src8/raksa/ (adegan.py, teks.py, musik.p
 Mesin: template/reel8bit/ (dunia.py = 3D, komposit.py = piksel + teks, musik8.py = musik, render.sh). Jangan mengubah mesin untuk satu episode.
 Baca juga .claude/skills/ig-ipadevpro/SKILL.md dan .claude/skills/ig-reel/SKILL.md.
 
-## 1. Topik
-Kandidat = carousel IG (get_post_performance days 60) dan thread (days 30) yang minimal 5x views biasa. Harus lolos "Aturan jangkauan v3" di PIPELINE.md: situasi langsung dikenali, ada satu tindakan keliru yang umum, orang ingin mengirimnya.
-Lewati topik yang ada di reels/antrean-8bit.json, reels/antrean.json, atau tabel Reels results.md. Pilih yang punya BENDA jelas dan perubahan yang bisa dilihat (pecah, menyebar, tersangkut, membengkak). Hindari 3D alat kelamin, luka terbuka, anak terluka.
-Fakta HANYA dari thread/carousel sumbernya. Tanpa klaim, angka, atau saran medis baru. Kalimat yang di sumbernya bersyarat tetap bersyarat di caption.
+## 1. Topik: 8-bit SAINS (permintaan Devi, 31 Des 2026)
+Semua Reel 8-bit baru bertema sains: fisika, kimia, biologi, bumi dan antariksa. BUKAN topik penyakit, gejala, atau parenting.
+Tetap pakai hook yang terbukti: kejadian sehari-hari + "Jangan X!", lalu SAINSNYA jadi inti cerita (zat, gaya, energi, atau partikel sebagai tokoh). Jangan jadi trivia tanpa situasi: Reel fakta sains lama tanpa larangan umumnya hanya 400-1.800 views, sedangkan "Termometer raksa pecah? Jangan disapu" 2.674 views dalam 4 jam dengan skip rate 27% (median Reel lain 45%).
+Harus punya: situasi yang langsung dikenali, satu tindakan keliru yang umum, BENDA jelas, dan perubahan yang bisa dilihat (pecah, menyebar, memuai, meletus, menguap). Hindari 3D alat kelamin, luka terbuka, anak terluka.
+Ambil dari reels/topik-sains-8bit.json (status "ide"), atau thread/carousel @ipadevpro yang bertema sains dan minimal 5x views biasa. Lewati yang ada di reels/antrean-8bit.json, reels/antrean.json, log.json, atau tabel Reels results.md. Bila ide tinggal kurang dari 4, tambah yang baru.
+FAKTA: isi bank topik baru ide, BELUM diperiksa. Bila sumbernya thread/carousel, pakai klaim yang ada di sana saja. Bila dari bank topik, cek tiap klaim, angka, dan langkah aman dengan WebSearch ke minimal 2 sumber tepercaya (lembaga resmi, universitas, buku teks, jurnal). Tulis di reels/src8/<kode>/sumber.md: klaim, URL, dan apa yang dikatakan sumber. Klaim yang tidak terkonfirmasi dibuang; bila larangannya sendiri tidak terkonfirmasi, ganti topik. Kalimat bersyarat tetap bersyarat.
+Jangan memberi resep atau takaran yang bisa dipakai membuat reaksi berbahaya; cukup kenapa berbahaya dan cara amannya.
 
 ## 2. Alur dan waktu (potong adegan TEPAT di ketukan musik)
 | Detik | Isi |
@@ -27,9 +30,9 @@ Fakta HANYA dari thread/carousel sumbernya. Tanpa klaim, angka, atau saran medis
 | 12.3-16.05 | DROP: bahaya atau alasan sebenarnya, warna berubah (mood) |
 | 16.05-17.93, 17.93-19.8 | Dua kesalahan lain, dicoret X |
 | 19.8-21.68, 21.68-24 | Dua langkah yang benar |
-| 24-25.42 | Langkah terakhir atau kapan ke dokter |
+| 24-25.42 | Langkah terakhir, istilah sainsnya, atau kapan mencari pertolongan |
 | 25.42-28 | "KIRIM KE ..." + maskot |
-Bila topiknya kesehatan, tanda kapan ke dokter wajib ada di layar atau caption.
+Bila ada risiko cedera atau keracunan, kapan mencari pertolongan wajib ada di layar atau caption.
 Jumlah adegan boleh lebih sedikit; batasnya tetap di detik-detik itu.
 
 ## 3. Membuat episode

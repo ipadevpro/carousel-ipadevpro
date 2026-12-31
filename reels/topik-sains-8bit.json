@@ -1,0 +1,56 @@
+[
+  {
+    "kode": "botol-beku",
+    "status": "ide",
+    "hook": "Botol kaca penuh air di freezer? Jangan!",
+    "sains": "air memuai saat membeku"
+  },
+  {
+    "kode": "telur-microwave",
+    "status": "ide",
+    "hook": "Telur utuh di microwave? Jangan!",
+    "sains": "uap terjebak, tekanan naik"
+  },
+  {
+    "kode": "pemutih-campur",
+    "status": "ide",
+    "hook": "Pemutih dan pembersih toilet? Jangan dicampur!",
+    "sains": "reaksi kimia melepas gas beracun"
+  },
+  {
+    "kode": "petir-pohon",
+    "status": "ide",
+    "hook": "Hujan petir? Jangan berteduh di bawah pohon!",
+    "sains": "listrik mencari jalur ke tanah"
+  },
+  {
+    "kode": "baterai-kembung",
+    "status": "ide",
+    "hook": "Baterai HP kembung? Jangan ditusuk!",
+    "sains": "gas di dalam sel litium dan korsleting"
+  },
+  {
+    "kode": "gelas-panas",
+    "status": "ide",
+    "hook": "Gelas kaca baru dari kompor? Jangan disiram air dingin!",
+    "sains": "kejut termal, pemuaian tidak merata"
+  },
+  {
+    "kode": "kaleng-semprot",
+    "status": "ide",
+    "hook": "Kaleng semprot kosong? Jangan dibakar!",
+    "sains": "tekanan gas naik bersama suhu"
+  },
+  {
+    "kode": "gerhana",
+    "status": "ide",
+    "hook": "Gerhana Matahari? Jangan dilihat langsung!",
+    "sains": "lensa mata memusatkan cahaya ke retina"
+  },
+  {
+    "kode": "soda-kocok",
+    "status": "ide",
+    "hook": "Botol soda terkocok? Jangan langsung dibuka!",
+    "sains": "gelembung CO2 dan tekanan"
+  }
+]
