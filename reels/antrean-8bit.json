@@ -130,5 +130,27 @@
     "musik": "gaya mars",
     "ig_post_id": "50651a22-f5c6-4da9-9a7d-3e8da4d61515",
     "tayang": "2027-01-11T11:00:00+07:00"
+  },
+  {
+    "kode": "knalpot",
+    "seri": "personifikasi",
+    "status": "terjadwal",
+    "judul": "Betis kena knalpot? Jangan diolesi pasta gigi",
+    "sumber": "reels/src8/knalpot/sumber.md",
+    "folder": "reels/src8/knalpot",
+    "musik": "gaya surf",
+    "ig_post_id": "c4183b4a-2846-499b-82ca-c5b06b8f5e82",
+    "tayang": "2027-01-18T11:00:00+07:00"
+  },
+  {
+    "kode": "lipan",
+    "seri": "personifikasi",
+    "status": "terjadwal",
+    "judul": "Digigit lipan? Jangan disayat",
+    "sumber": "reels/src8/lipan/sumber.md",
+    "folder": "reels/src8/lipan",
+    "musik": "gaya gamelan",
+    "ig_post_id": "5804b26d-6c6c-48a7-a4d3-60176ed68d26",
+    "tayang": "2027-01-25T11:00:00+07:00"
   }
 ]
