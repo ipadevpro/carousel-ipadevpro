@@ -42,5 +42,82 @@
     "musik": "terang, geser -2",
     "ig_post_id": "211a5d25-e08a-4e6b-90c2-0b20a92835e6",
     "tayang": "2027-01-07T11:00:00+07:00"
+  },
+  {
+    "kode": "soda",
+    "seri": "sains",
+    "status": "terjadwal",
+    "judul": "Botol soda terkocok? Jangan langsung dibuka",
+    "sumber": "reels/src8/soda/sumber.md",
+    "folder": "reels/src8/soda",
+    "musik": "terang, geser 1",
+    "ig_post_id": "19756207-5b3e-4270-b48b-1bb7d3a8e1c6",
+    "tayang": "2027-01-09T11:00:00+07:00"
+  },
+  {
+    "kode": "balap-tubuh",
+    "seri": "balap",
+    "status": "terjadwal",
+    "judul": "Bulan lahirmu = jagoanmu: di dalam perut",
+    "sumber": "reels/src8/balap-tubuh/sumber.md",
+    "folder": "reels/src8/balap-tubuh",
+    "musik": "terang, geser 2",
+    "ig_post_id": "fa87dd2b-ea90-465a-8222-775f8342461f",
+    "tayang": "2027-01-14T11:00:00+07:00"
+  },
+  {
+    "kode": "pemutih",
+    "seri": "sains",
+    "status": "terjadwal",
+    "judul": "Pemutih + pembersih toilet? Jangan dicampur",
+    "sumber": "reels/src8/pemutih/sumber.md",
+    "folder": "reels/src8/pemutih",
+    "musik": "gelap, geser 0",
+    "ig_post_id": "4448f74d-9ed3-4232-ae29-32d3f1048758",
+    "tayang": "2027-01-16T11:00:00+07:00"
+  },
+  {
+    "kode": "balap-surya",
+    "seri": "balap",
+    "status": "terjadwal",
+    "judul": "Bulan lahirmu = jagoanmu: tata surya",
+    "sumber": "reels/src8/balap-surya/sumber.md",
+    "folder": "reels/src8/balap-surya",
+    "musik": "gelap, geser -1",
+    "ig_post_id": "223b696d-b943-4fd8-ae49-ca675efb231e",
+    "tayang": "2027-01-21T11:00:00+07:00"
+  },
+  {
+    "kode": "botol-beku",
+    "seri": "sains",
+    "status": "terjadwal",
+    "judul": "Botol kaca penuh air di freezer? Jangan",
+    "sumber": "reels/src8/botol-beku/sumber.md",
+    "folder": "reels/src8/botol-beku",
+    "musik": "terang, geser -3",
+    "ig_post_id": "b7de2911-6264-4aa9-877a-320cdb8e0218",
+    "tayang": "2027-01-23T11:00:00+07:00"
+  },
+  {
+    "kode": "balap-laut",
+    "seri": "balap",
+    "status": "terjadwal",
+    "judul": "Bulan lahirmu = jagoanmu: laut dalam",
+    "sumber": "reels/src8/balap-laut/sumber.md",
+    "folder": "reels/src8/balap-laut",
+    "musik": "gelap, geser 3",
+    "ig_post_id": "ad294a14-2170-40fe-b3ea-65cfe06907f0",
+    "tayang": "2027-01-28T11:00:00+07:00"
+  },
+  {
+    "kode": "baterai",
+    "seri": "sains",
+    "status": "terjadwal",
+    "judul": "Baterai HP kembung? Jangan ditusuk",
+    "sumber": "reels/src8/baterai/sumber.md",
+    "folder": "reels/src8/baterai",
+    "musik": "gelap, geser -3",
+    "ig_post_id": "6c25c638-ea4a-4739-9c59-5ec56089bd7c",
+    "tayang": "2027-01-30T11:00:00+07:00"
   }
 ]

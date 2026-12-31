@@ -1,7 +1,7 @@
 [
   {
     "kode": "botol-beku",
-    "status": "ide",
+    "status": "dipakai",
     "hook": "Botol kaca penuh air di freezer? Jangan!",
     "sains": "air memuai saat membeku"
   },
@@ -13,19 +13,19 @@
   },
   {
     "kode": "pemutih-campur",
-    "status": "ide",
+    "status": "dipakai",
     "hook": "Pemutih dan pembersih toilet? Jangan dicampur!",
     "sains": "reaksi kimia melepas gas beracun"
   },
   {
     "kode": "petir-pohon",
-    "status": "ide",
+    "status": "dipakai di balap-lab",
     "hook": "Hujan petir? Jangan berteduh di bawah pohon!",
     "sains": "listrik mencari jalur ke tanah"
   },
   {
     "kode": "baterai-kembung",
-    "status": "ide",
+    "status": "dipakai",
     "hook": "Baterai HP kembung? Jangan ditusuk!",
     "sains": "gas di dalam sel litium dan korsleting"
   },
@@ -49,8 +49,32 @@
   },
   {
     "kode": "soda-kocok",
-    "status": "ide",
+    "status": "dipakai",
     "hook": "Botol soda terkocok? Jangan langsung dibuka!",
     "sains": "gelembung CO2 dan tekanan"
+  },
+  {
+    "kode": "es-kering",
+    "status": "ide",
+    "hook": "Es kering di wadah tertutup? Jangan!",
+    "sains": "menyublim jadi gas, tekanan naik"
+  },
+  {
+    "kode": "sendok-panas",
+    "status": "ide",
+    "hook": "Sendok logam ditinggal di panci panas? Jangan dipegang!",
+    "sains": "konduksi panas"
+  },
+  {
+    "kode": "minyak-air-cuci",
+    "status": "ide",
+    "hook": "Minyak bekas dibuang ke wastafel? Jangan!",
+    "sains": "lemak membeku di pipa"
+  },
+  {
+    "kode": "kacamata-api",
+    "status": "ide",
+    "hook": "Kaca pembesar ditinggal di jendela? Jangan!",
+    "sains": "lensa memusatkan cahaya"
   }
 ]

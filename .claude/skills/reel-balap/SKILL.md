@@ -8,8 +8,9 @@ description: >-
 
 # reel-balap (seri 3)
 Ide dari format balapan stickman per bulan lahir yang ditunjukkan Devi (31 Des 2026), dengan gambar dan karakter sendiri. Jangan meniru aset, arena, atau nama akun lain.
-Contoh lengkap: reels/src8/balap-lab/ (arena.py, musik.py, sumber.md, caption-ig.txt). BACA dulu.
-Mesin: template/balap8bit/balap.py (pelari, papan 12 bulan, judul, chip, video). 2D langsung di kisi 180x320, tanpa Blender; render sekitar 10 detik.
+Contoh lengkap: reels/src8/balap-tubuh/ (arena.py, musik.py, sumber.md, caption-ig.txt). BACA dulu, juga .claude/skills/reel-poles/SKILL.md. balap-lab adalah versi pertama tanpa mesin generik.
+Mesin generik: template/balap8bit/lomba.py: cukup isi UNDI dan 5 ruang; animasi keluar yang tersedia: amblas, meleleh, larut, serap, kering, batuk, pental, beku, sengat, hilang, telan, gepeng. Efek suara dasar: arena.L.suara(efek, ting).
+Mesin dasar: template/balap8bit/balap.py (pelari, papan 12 bulan, judul, chip, video). 2D langsung di kisi 180x320, tanpa Blender; render sekitar 10 detik.
 
 ## Alur (28 detik, ikuti ketukan musik)
 0-4.8 barisan 12 bulan + hitung mundur | 4.8 GO, rintangan 1 | 8.45 rintangan 2 | 12.3 DROP, rintangan 3 paling dramatis | 16.05 rintangan 4 | 19.8 rintangan 5 dengan kejutan di akhir | 25.42 podium + pertanyaan.

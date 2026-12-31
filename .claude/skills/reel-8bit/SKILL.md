@@ -20,6 +20,7 @@ Baca juga .claude/skills/ig-ipadevpro/SKILL.md dan .claude/skills/ig-reel/SKILL.
 | Kamis | `balap` | balapan bulan lahir: ikuti .claude/skills/reel-balap/SKILL.md, bukan bagian 2-4 di bawah |
 | Sabtu | `sains` | gejala fisika/kimia/bumi dijelaskan lewat kejadian: apa yang terjadi, kenapa, cara benarnya. Tanpa tokoh "aku" |
 Tulis "seri" di reels/antrean-8bit.json.
+Baca juga .claude/skills/reel-poles/SKILL.md (gerak, efek suara CC0, area aman, pemeriksaan). Seri sains memakai mesin 2D template/balap8bit/sains.py (contoh reels/src8/baterai/), bukan Blender: bagian 3, 3b, dan 4 di bawah hanya untuk personifikasi. Benda 3D bersama ada di template/reel8bit/alat.py.
 
 ### Seri sains
 Bukan topik penyakit, gejala, atau parenting. Adegan 9.9-12.3 dipakai untuk istilah atau prinsip sainsnya, bukan perkenalan tokoh.
