@@ -28,7 +28,7 @@ def gradasi(w, h, cols, n=9):
     y = np.linspace(0, 1, h)[:, None].repeat(w, 1); b = np.tile(BY, (h // 4 + 1, w // 4 + 1))[:h, :w]; q = np.floor(y * (n - 1) + b).clip(0, n - 1) / (n - 1); p = np.linspace(0, 1, len(cols))
     return Image.fromarray(np.stack([np.interp(q, p, [c[i] for c in cols]) for i in range(3)], -1).astype(np.uint8))
 # ---- huruf
-KECIL = {k: v.split() for k, v in dict(A='010 101 111 101 101', B='110 101 110 101 110', C='011 100 100 100 011', D='110 101 101 101 110', E='111 100 110 100 111', F='111 100 110 100 100', G='011 100 101 101 011', I='111 010 010 010 111', J='001 001 001 101 010', K='101 101 110 101 101', L='100 100 100 100 111', M='101 111 111 101 101', N='110 101 101 101 101', O='010 101 101 101 010', P='110 101 110 100 100', R='110 101 110 101 101', S='011 100 010 001 110', T='111 010 010 010 010', U='101 101 101 101 111', V='101 101 101 101 010').items()}
+KECIL = {k: v.split() for k, v in dict(A='010 101 111 101 101', B='110 101 110 101 110', C='011 100 100 100 011', D='110 101 101 101 110', E='111 100 110 100 111', F='111 100 110 100 100', G='011 100 101 101 011', I='111 010 010 010 111', J='001 001 001 101 010', K='101 101 110 101 101', L='100 100 100 100 111', M='101 111 111 101 101', N='110 101 101 101 101', O='010 101 101 101 010', P='110 101 110 100 100', R='110 101 110 101 101', S='011 100 010 001 110', T='111 010 010 010 010', U='101 101 101 101 111', V='101 101 101 101 010', H='101 101 111 101 101', W='101 101 111 111 101', X='101 101 010 101 101', Y='101 101 010 010 010', Z='111 001 010 100 111', Q='010 101 101 110 011', **{'0': '111 101 101 101 111', '1': '010 110 010 010 111', '2': '110 001 010 100 111', '3': '110 001 010 001 110', '4': '101 101 111 001 001', '5': '111 100 110 001 110', '6': '011 100 111 101 111', '7': '111 001 010 010 010', '8': '111 101 111 101 111', '9': '111 101 111 001 110', '!': '010 010 010 000 010', ' ': '000 000 000 000 000', '-': '000 000 111 000 000', '%': '101 001 010 100 101', '+': '000 010 111 010 000'}).items()}
 def kecil(d, s, x, y, c):
     for i, h in enumerate(s):
         for r, b in enumerate(KECIL[h]):
@@ -91,6 +91,36 @@ def pasang(im, b, x, y, label=True, putar=0, **k):
 def kilat(d, x0, y0, x1, y1, seed, c=(255, 255, 255), tebal=3):
     r = random.Random(seed); P = [(x0, y0)] + [(lerp(x0, x1, i / 7) + r.uniform(-9, 9), lerp(y0, y1, i / 7)) for i in range(1, 7)] + [(x1, y1)]; d.line(P, fill=(150, 120, 255), width=tebal + 3); d.line(P, fill=c, width=tebal)
     for i in (2, 4): q = P[i]; d.line((q, (q[0] + r.choice((-1, 1)) * 14, q[1] + 16)), fill=(190, 170, 255), width=1)
+def pantul(t, a, b):
+    """0 ke 1 dengan ancang-ancang kecil dan lewat sedikit sebelum diam"""
+    k = min(1, max(0, (t - a) / (b - a))); return 0 if k <= 0 else 1 if k >= 1 else -.08 * math.sin(math.pi * k / .18) if k < .18 else 1 - (1 - (k - .18) / .82)**2 * math.cos((k - .18) / .82 * 4.4)
+def guncang(im, t, W_, kuat=3, lama=.4):
+    for q in W_:
+        if 0 <= t - q < lama: r = random.Random(int(t * 30)); k = kuat * (1 - (t - q) / lama); im = im.transform(im.size, Image.AFFINE, (1, 0, round(r.uniform(-k, k)), 0, 1, round(r.uniform(-k, k))))
+    return im
+def bintang(d, x, y, r, c, n=8, p=0):
+    """ledakan komik"""
+    P = [(x + (r if i % 2 == 0 else r * .5) * math.cos(p + math.pi * i / n), y + (r if i % 2 == 0 else r * .5) * math.sin(p + math.pi * i / n)) for i in range(2 * n)]; d.polygon(P, fill=c, outline=OUT)
+def bola(d, x, y, r, c, ry=None):
+    """bola pixel bergaris tepi dengan bayangan dan kilau"""
+    ry = ry or r; d.ellipse((x - r - 1, y - ry - 1, x + r + 1, y + ry + 1), fill=OUT); d.ellipse((x - r, y - ry, x + r, y + ry), fill=mix(c, OUT, .28)); d.ellipse((x - r, y - ry, x + r * .72, y + ry * .72), fill=c)
+    if r > 4: d.ellipse((x - r * .62, y - ry * .68, x - r * .18, y - ry * .3), fill=mix(c, WHITE, .65))
+def kotak(d, x0, y0, x1, y1, c, l=True):
+    """kotak bergaris tepi: sisi kiri-atas terang, kanan-bawah gelap"""
+    x0, x1 = sorted((x0, x1)); y0, y1 = sorted((y0, y1)); d.rectangle((x0 - 1, y0 - 1, x1 + 1, y1 + 1), fill=OUT); d.rectangle((x0, y0, x1, y1), fill=c)
+    if l and x1 - x0 > 4 and y1 - y0 > 4: d.line((x0, y0, x1, y0), fill=mix(c, WHITE, .5)); d.line((x0, y0, x0, y1), fill=mix(c, WHITE, .5)); d.line((x0, y1, x1, y1), fill=mix(c, OUT, .4)); d.line((x1, y0, x1, y1), fill=mix(c, OUT, .4))
+def silang(im, x, y, s, k, c=RED):
+    """tanda X digambar bertahap, k 0-1"""
+    d = ImageDraw.Draw(im); n = int(2 * s)
+    for w, q in ((4, OUT), (2, c)):
+        for i in range(n + 1):
+            for p, on in ((i, i <= n * min(1, k * 2)), (n - i, i <= n * max(0, k * 2 - 1))):
+                if on and k > 0: d.rectangle((x - s + p - w, y - s + i - w, x - s + p + w, y - s + i + w), fill=q)
+def sambung(im, awal, t):
+    """lingkaran terbuka ke frame pertama pada 0,3 detik terakhir: video berputar tanpa patah"""
+    k = ease(t, DUR - .32, DUR - .02)
+    if k <= 0: return im
+    m = Image.new('L', im.size); r = 190 * k; ImageDraw.Draw(m).ellipse((W / 2 - r, 170 - r, W / 2 + r, 170 + r), fill=255); im = im.copy(); im.paste(awal, (0, 0), m); return im
 def jalankan(frame, ep):
     global _F; _F = frame
     if sys.argv[1] == 'cek':
