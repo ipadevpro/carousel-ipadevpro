@@ -20,6 +20,9 @@ def merayap(L, jalur, u0, t, s=1.):
         u = u0 - (.52 + i * .46) * s; d = f(u + .05) - f(u - .05); k = 1 - .45 * max(0, i - 9) / 6; e.location = f(u); e.scale = (k, k, k); e.rotation_euler = (0, 0, math.atan2(d.y, d.x))
         for l, q in K: l.rotation_euler = (.25 * q * max(0, math.sin(t * 14 - i * .9 + (q > 0) * 3.14)), 0, .42 * math.sin(t * 14 - i * .9 + (q > 0) * 3.14))
 def cutter(g): grup(g); e = empty(); box((.52, .26, 2.6), KUN, (0, 0, 1.7), p=e, bev=.10); box((.30, .28, .7), HITAM, (0, -.02, 1.9), p=e, bev=.05); reg(par(mesh('mata', [(-.17, -.02, .45), (.17, -.02, .45), (.17, -.02, -.55), (-.17, -.02, -.15), (-.17, .02, .45), (.17, .02, .45), (.17, .02, -.55), (-.17, .02, -.15)], [(0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)], PISAU, False), e)); return e
+grup('A'); _ub = [foto(box((.945, .945, .14), mat(f'ubinA{i}', c, .5), (0, 0, -60), bev=.025), 'granit', 2.2, .7, 1, True).data for i, c in enumerate([(.06, .34, .36), (.025, .20, .25)])]; box((29, 21, .1), mat('natA', (.01, .04, .06), .9), (1.5, 4.5, -.13), bev=0)      # lantai dingin khusus adegan 1 supaya lipan menonjol
+for i in range(-8, 9):
+    for j in range(-6, 15): o = bpy.data.objects.new('uA', _ub[(i + j) % 2]); col.objects.link(o); o.location = (i + .5, j + .5, -.07); b = o.modifiers.new('b', 'BEVEL'); b.width = .025; b.segments = 3; reg(o)
 HA = tangan('A', KULIT, BAJU, 1.15); HA.location = (1.75, 1.0, .42); grup('A'); BKK = sph(.26, mat('bengkak', (1, .10, .06), .4, emit=.35), (.35, .80, .95), (1.2, 1, .5)); LA = lipan('A', 15, .82); CA = cutter('A')
 kulit_potong('B'); TR = empty(); [par(reg(tube('tr', [(q * .75, 0, 1.6), (q * .62, 0, .7), (q * .25, 0, -.25)], [.22, .17, .03], HITAM)), TR) for q in (-1, 1)]; CB = cutter('B'); grup('B'); TB = [(sph(1, BISA2, seg=16), rnd.uniform(-2.5, 2.5), rnd.uniform(.15, 2.0), rnd.uniform(.10, .26), rnd.uniform(0, 6)) for _ in range(46)]
 latar('C', mat('c', (.30, .10, .30), .8), 'batu', 3.5, 4); MC, EC = tetes('C', BISA, .98); grup('C'); TC = [(sph(1, BISA2, seg=18), i * .55, rnd.uniform(1.7, 3.0), rnd.uniform(.3, 4.4), rnd.uniform(.12, .28)) for i in range(20)]
@@ -56,4 +59,4 @@ def pose(t, g):
         view((-.1, -7.4, 3.5), (0, 0, 2.45), 38)
     elif g == 'E2': HK.location = (1.75, -.1, 1.55); HK.rotation_euler = (0, math.radians(6), 0); k = ease(t, 21.8, 22.5); KP.location = (.2, -.15, lerp(5, 2.12, k)); s = 1 + .08 * math.sin(math.pi * min(1, max(0, t - 22.5) / .3)); KP.scale = (s, s, 2 - s); view((-.2, -7.0, 3.7), (0, 0, 1.6), 38)
     else: lompat(MF, t, 0, -1.5, 24.0, 1, .22); kedip(EF, t, 1.7); u = ease(t, 24, 26); view((0, lerp(-9.0, -8.4, u), 3.0), (0, -.4, 1.7), 40)
-jalan(pose, nama, tanpa_lantai=('B', 'E1'))
+jalan(pose, nama, tanpa_lantai=('A', 'B', 'E1'))
