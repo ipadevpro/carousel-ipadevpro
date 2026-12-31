@@ -19,7 +19,9 @@ Disarikan 31 Des 2026 dari panduan OpenMontage (github.com/OpenMontageInc/OpenMo
 - Maks 2 baris judul, tampil minimal 1,5 detik.
 
 ## Suara
-- Musik dari musik8.py. Efek dari template/sfx (57 efek CC0) lewat template/reel8bit/sfx.py: efek('petir', detik, volume, nada). Efek otomatis mulai 15 ms sebelum gambar.
+- MUSIK WAJIB BEDA TIAP EPISODE (keluhan Devi, 31 Des 2026: "ko musiknya sama semua"). Jangan memakai selesai() bawaan musik8 (satu aransemen EDM, hanya nadanya digeser). Pakai template/reel8bit/gaya.py: `from gaya import selesai; selesai(__file__, 'koplo')`. Gaya: koplo, sirkus, synthwave, laut, funk, tegang, kotakmusik, rock, mars, surf, gamelan, chacha, ska. Pilih yang cocok dengan topiknya dan belum dipakai di 6 episode terakhir (lihat "musik" di antrean-8bit.json). Bila semua sudah terpakai, tulis gaya baru di G (drum, bas, iringan, dan 8 birama melodi baru), lalu `python3 gaya.py`: kemiripan irama dengan gaya lain di bawah 0,8.
+- sirkus, mars, dan ska agak mirip: jangan berurutan. Hindari ting() bernada di akhir; bisa bentrok dengan tangga nadanya.
+- Efek dari template/sfx (57 efek CC0) lewat template/reel8bit/sfx.py: efek('petir', detik, volume, nada). Efek otomatis mulai 15 ms sebelum gambar.
 - Tiap kejadian yang terlihat punya suara; tiap ganti adegan 'wus2' pelan.
 - Menambah efek: hanya CC0 atau domain publik yang jelas, catat di template/sfx/LISENSI.md. Sumber siap pakai: github.com/Robj1925/free-sfx-library. JANGAN mengambil dari YouTube: lisensi standar YouTube Audio Library hanya untuk video YouTube, dan unggahan "free sfx" sering tidak jelas pemiliknya.
 - Target -14 sampai -11 LUFS, true peak di bawah -1 dBTP.

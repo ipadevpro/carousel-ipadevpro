@@ -48,7 +48,7 @@ Jumlah adegan boleh lebih sedikit; batasnya tetap di detik-detik itu.
     mkdir -p reels/src8/<kode>    # lalu tulis adegan.py, teks.py, musik.py
 - adegan.py: `from dunia import *`; ubin() bila perlu lantai; grup('A') sebelum membuat benda tiap adegan; nama(t) dan pose(t, g); akhiri jalan(pose, nama). Semua gerak fungsi dari t. Alat: mat, metal, sph, box, cyl, lathe, tube, mesh, empty, bead, mascot, kedip, tangan, light, view(posisi, tujuan, lensa), mood(k). Benda animasi cukup diberi location/rotation/scale di pose.
 - teks.py: `from komposit import *`; SHOT, hud(im, t), dan bila perlu efek (vapor), tempel (label yang harus terbaca), GUNCANG.
-- musik.py: `from musik8 import *`; efek dengan add(fx, detik, tone/noise) dan ting; akhiri selesai(__file__, 'terang' atau 'gelap', geser). Ganti suasana atau geser (-3 sampai 3) dari episode sebelumnya.
+- musik.py: `from musik8 import *`; efek dengan add(fx, detik, tone/noise) dan ting; akhiri selesai(__file__, 'nama gaya') dari template/reel8bit/gaya.py. Gaya musik harus beda tiap episode; lihat reel-poles.
 
 Supaya benar-benar terbaca di 135x240:
 - Satu benda utama per adegan, lebar sekitar sepertiga layar atau lebih, bentuk sederhana, warna beda terang dengan latarnya. Benda putih jangan di atas latar putih.

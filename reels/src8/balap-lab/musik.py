@@ -1,6 +1,7 @@
 """Musik + efek balapan #1. Detik keluar mengikuti KELUAR di arena.py."""
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../template/reel8bit'))
 from musik8 import *
+from gaya import selesai
 from sfx import efek
 for i in range(12): efek('lompat2', .15 + i * .2, .16, 1 + i * .05); ting(.15 + i * .2, 72 + (0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19)[i], .05)
 for t in (3.0, 3.6, 4.2): efek('hitung', t, .5)
@@ -15,4 +16,4 @@ efek('jatuh', 17.72, .5); efek('berat', 18.6, .5)
 for i in range(7): efek('seluncur', 19.9 + i * .24, .22, 1.3)
 efek('peluit_turun', 21.5, .4); efek('mendarat', 22.0, .6); efek('embus', 22.1, .35, 1.3, ulang=3, jeda=1.1)
 efek('menang', 25.42, .55); efek('sorak', 25.5, .35); efek('popper', 25.45, .5)
-selesai(__file__, 'terang', -2)
+selesai(__file__, 'koplo', 0)

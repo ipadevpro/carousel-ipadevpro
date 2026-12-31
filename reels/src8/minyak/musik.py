@@ -1,6 +1,7 @@
 """Efek suara episode minyak; musiknya dari mesin."""
 import os, sys; sys.path.insert(0, os.environ.get('MESIN') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../template/reel8bit'))
 from musik8 import *
+from gaya import selesai
 def api(a, b, v):      # api berderak
     t = a
     while t < b: add(fx, t, noise(.05, v * float(R_.uniform(.4, 1)), int(R_.integers(2, 6)), 5)); t += float(R_.uniform(.05, .16))
@@ -16,5 +17,5 @@ for i in range(6): add(fx, 16.1 + i * .33, noise(.24, .22, 2, 2))      # dikibas
 for i in range(9): add(fx, 17.95 + i * .2, tone(130 if i % 2 else 165, .09, .20, tri=True, fr2=70)); add(fx, 18.0 + i * .2, noise(.12, .12, 3, 2))      # lari
 api(19.8, 20.7, .10); [ting(20.3 + i * .08, 80 + i, .08) for i in range(7)]; add(fx, 20.95, noise(.04, .4, 5)); add(fx, 20.98, tone(500, .5, .08, tri=True, fr2=120))      # kenop
 api(21.7, 22.6, .18); add(fx, 22.72, tone(f(74), .9, .22, .5, dec=4)); add(fx, 22.72, tone(f(81) * 1.02, .7, .13, .25, dec=5)); add(fx, 22.75, noise(.8, .16, 1, 3))      # tutup logam
-[add(fx, 24.0 + i * .35, tone(f(81 if i % 2 else 76), .30, .13, .5, dec=1)) for i in range(4)]; [ting(25.42 + i * .09, m, .13) for i, m in enumerate((77, 81, 84, 89))]
-selesai(__file__, 'gelap', 2)
+[add(fx, 24.0 + i * .35, tone(f(81 if i % 2 else 76), .30, .13, .5, dec=1)) for i in range(4)]
+selesai(__file__, 'chacha', 0)
